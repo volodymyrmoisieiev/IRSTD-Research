@@ -1,0 +1,636 @@
+{
+  "unet-e12": {
+    "thresholds": {
+      "0.01": {
+        "threshold": null,
+        "calibration_point": null,
+        "reason": "all_points_over_budget"
+      },
+      "0.10": {
+        "threshold": 0.95,
+        "calibration_point": {
+          "threshold": 0.95,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 714,
+          "fp": 50,
+          "fn": 20,
+          "object_f1": 0.9532710280373832,
+          "object_precision": 0.9345549738219895,
+          "pd": 0.9727520435967303,
+          "fppi": 0.06983240223463687,
+          "localization_error_px": 0.23989129001071982,
+          "pixel_tp": 6377,
+          "pixel_fp": 1054,
+          "pixel_fn": 1120,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.8543676312968917,
+          "pixel_precision": 0.8581617548109272,
+          "pixel_recall": 0.8506069094304388,
+          "iou": 0.7457607297392118,
+          "niou": 0.7702748816546532,
+          "pixel_fa": 4.152280498634207e-06
+        },
+        "reason": null
+      },
+      "0.50": {
+        "threshold": 0.95,
+        "calibration_point": {
+          "threshold": 0.95,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 714,
+          "fp": 50,
+          "fn": 20,
+          "object_f1": 0.9532710280373832,
+          "object_precision": 0.9345549738219895,
+          "pd": 0.9727520435967303,
+          "fppi": 0.06983240223463687,
+          "localization_error_px": 0.23989129001071982,
+          "pixel_tp": 6377,
+          "pixel_fp": 1054,
+          "pixel_fn": 1120,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.8543676312968917,
+          "pixel_precision": 0.8581617548109272,
+          "pixel_recall": 0.8506069094304388,
+          "iou": 0.7457607297392118,
+          "niou": 0.7702748816546532,
+          "pixel_fa": 4.152280498634207e-06
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.95,
+        "calibration_point": {
+          "threshold": 0.95,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 714,
+          "fp": 50,
+          "fn": 20,
+          "object_f1": 0.9532710280373832,
+          "object_precision": 0.9345549738219895,
+          "pd": 0.9727520435967303,
+          "fppi": 0.06983240223463687,
+          "localization_error_px": 0.23989129001071982,
+          "pixel_tp": 6377,
+          "pixel_fp": 1054,
+          "pixel_fn": 1120,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.8543676312968917,
+          "pixel_precision": 0.8581617548109272,
+          "pixel_recall": 0.8506069094304388,
+          "iou": 0.7457607297392118,
+          "niou": 0.7702748816546532,
+          "pixel_fa": 4.152280498634207e-06
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "cbea93c03295139272b039503479745f7b4e00e2d376939a8c07f0bf867fd3e9"
+  },
+  "dnanet-e10": {
+    "thresholds": {
+      "0.01": {
+        "threshold": null,
+        "calibration_point": null,
+        "reason": "all_points_over_budget"
+      },
+      "0.10": {
+        "threshold": null,
+        "calibration_point": null,
+        "reason": "all_points_over_budget"
+      },
+      "0.50": {
+        "threshold": 0.999,
+        "calibration_point": {
+          "threshold": 0.999,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 705,
+          "fp": 78,
+          "fn": 29,
+          "object_f1": 0.9294660514172709,
+          "object_precision": 0.9003831417624522,
+          "pd": 0.9604904632152589,
+          "fppi": 0.10893854748603352,
+          "localization_error_px": 0.27490906343668675,
+          "pixel_tp": 5297,
+          "pixel_fp": 1363,
+          "pixel_fn": 2200,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7483223846860211,
+          "pixel_precision": 0.7953453453453454,
+          "pixel_recall": 0.7065492863812192,
+          "iou": 0.5978555304740406,
+          "niou": 0.6961586811248498,
+          "pixel_fa": 5.36959992375562e-06
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.999,
+        "calibration_point": {
+          "threshold": 0.999,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 705,
+          "fp": 78,
+          "fn": 29,
+          "object_f1": 0.9294660514172709,
+          "object_precision": 0.9003831417624522,
+          "pd": 0.9604904632152589,
+          "fppi": 0.10893854748603352,
+          "localization_error_px": 0.27490906343668675,
+          "pixel_tp": 5297,
+          "pixel_fp": 1363,
+          "pixel_fn": 2200,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7483223846860211,
+          "pixel_precision": 0.7953453453453454,
+          "pixel_recall": 0.7065492863812192,
+          "iou": 0.5978555304740406,
+          "niou": 0.6961586811248498,
+          "pixel_fa": 5.36959992375562e-06
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "95d20cf4fad75308785d6975fbef3d351fa79eeaeafb79eb3df341ad91bb780a"
+  },
+  "dnanet-e12": {
+    "thresholds": {
+      "0.01": {
+        "threshold": null,
+        "calibration_point": null,
+        "reason": "all_points_over_budget"
+      },
+      "0.10": {
+        "threshold": 0.999,
+        "calibration_point": {
+          "threshold": 0.999,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 682,
+          "fp": 58,
+          "fn": 52,
+          "object_f1": 0.9253731343283582,
+          "object_precision": 0.9216216216216216,
+          "pd": 0.9291553133514986,
+          "fppi": 0.08100558659217877,
+          "localization_error_px": 0.25148362832894616,
+          "pixel_tp": 5148,
+          "pixel_fp": 1272,
+          "pixel_fn": 2349,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7398146152187971,
+          "pixel_precision": 0.8018691588785046,
+          "pixel_recall": 0.6866746698679472,
+          "iou": 0.5870680807389668,
+          "niou": 0.6992882943620468,
+          "pixel_fa": 5.011101322829897e-06
+        },
+        "reason": null
+      },
+      "0.50": {
+        "threshold": 0.999,
+        "calibration_point": {
+          "threshold": 0.999,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 682,
+          "fp": 58,
+          "fn": 52,
+          "object_f1": 0.9253731343283582,
+          "object_precision": 0.9216216216216216,
+          "pd": 0.9291553133514986,
+          "fppi": 0.08100558659217877,
+          "localization_error_px": 0.25148362832894616,
+          "pixel_tp": 5148,
+          "pixel_fp": 1272,
+          "pixel_fn": 2349,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7398146152187971,
+          "pixel_precision": 0.8018691588785046,
+          "pixel_recall": 0.6866746698679472,
+          "iou": 0.5870680807389668,
+          "niou": 0.6992882943620468,
+          "pixel_fa": 5.011101322829897e-06
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.999,
+        "calibration_point": {
+          "threshold": 0.999,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 682,
+          "fp": 58,
+          "fn": 52,
+          "object_f1": 0.9253731343283582,
+          "object_precision": 0.9216216216216216,
+          "pd": 0.9291553133514986,
+          "fppi": 0.08100558659217877,
+          "localization_error_px": 0.25148362832894616,
+          "pixel_tp": 5148,
+          "pixel_fp": 1272,
+          "pixel_fn": 2349,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7398146152187971,
+          "pixel_precision": 0.8018691588785046,
+          "pixel_recall": 0.6866746698679472,
+          "iou": 0.5870680807389668,
+          "niou": 0.6992882943620468,
+          "pixel_fa": 5.011101322829897e-06
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "b18a875b74ede9ce31be870df50f5f748489fa484461307a512f3c0e3fae1e8c"
+  },
+  "segformer_imagenet-e12": {
+    "thresholds": {
+      "0.01": {
+        "threshold": null,
+        "calibration_point": null,
+        "reason": "all_points_over_budget"
+      },
+      "0.10": {
+        "threshold": 0.95,
+        "calibration_point": {
+          "threshold": 0.95,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 714,
+          "fp": 28,
+          "fn": 20,
+          "object_f1": 0.967479674796748,
+          "object_precision": 0.9622641509433962,
+          "pd": 0.9727520435967303,
+          "fppi": 0.03910614525139665,
+          "localization_error_px": 0.419505587073646,
+          "pixel_tp": 5217,
+          "pixel_fp": 1152,
+          "pixel_fn": 2280,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7524881003894418,
+          "pixel_precision": 0.8191238813000471,
+          "pixel_recall": 0.6958783513405362,
+          "iou": 0.6031911203607353,
+          "niou": 0.5928025907069744,
+          "pixel_fa": 4.5383559150157555e-06
+        },
+        "reason": null
+      },
+      "0.50": {
+        "threshold": 0.95,
+        "calibration_point": {
+          "threshold": 0.95,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 714,
+          "fp": 28,
+          "fn": 20,
+          "object_f1": 0.967479674796748,
+          "object_precision": 0.9622641509433962,
+          "pd": 0.9727520435967303,
+          "fppi": 0.03910614525139665,
+          "localization_error_px": 0.419505587073646,
+          "pixel_tp": 5217,
+          "pixel_fp": 1152,
+          "pixel_fn": 2280,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7524881003894418,
+          "pixel_precision": 0.8191238813000471,
+          "pixel_recall": 0.6958783513405362,
+          "iou": 0.6031911203607353,
+          "niou": 0.5928025907069744,
+          "pixel_fa": 4.5383559150157555e-06
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.95,
+        "calibration_point": {
+          "threshold": 0.95,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 714,
+          "fp": 28,
+          "fn": 20,
+          "object_f1": 0.967479674796748,
+          "object_precision": 0.9622641509433962,
+          "pd": 0.9727520435967303,
+          "fppi": 0.03910614525139665,
+          "localization_error_px": 0.419505587073646,
+          "pixel_tp": 5217,
+          "pixel_fp": 1152,
+          "pixel_fn": 2280,
+          "valid_pixels": 253836416,
+          "pixel_f1": 0.7524881003894418,
+          "pixel_precision": 0.8191238813000471,
+          "pixel_recall": 0.6958783513405362,
+          "iou": 0.6031911203607353,
+          "niou": 0.5928025907069744,
+          "pixel_fa": 4.5383559150157555e-06
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "84a3557bd4d3e2349f22df79f99daecfd3205cf914f05800eb4d6c92088c5aa7"
+  },
+  "yolo_scratch-e11": {
+    "thresholds": {
+      "0.01": {
+        "threshold": 0.6,
+        "calibration_point": {
+          "threshold": 0.6,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 417,
+          "fp": 7,
+          "fn": 317,
+          "object_f1": 0.7202072538860104,
+          "object_precision": 0.9834905660377359,
+          "pd": 0.5681198910081744,
+          "fppi": 0.009776536312849162,
+          "localization_error_px": 0.2803756933092092
+        },
+        "reason": null
+      },
+      "0.10": {
+        "threshold": 0.35,
+        "calibration_point": {
+          "threshold": 0.35,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 638,
+          "fp": 38,
+          "fn": 96,
+          "object_f1": 0.9049645390070922,
+          "object_precision": 0.9437869822485208,
+          "pd": 0.8692098092643051,
+          "fppi": 0.05307262569832402,
+          "localization_error_px": 0.3165706367329125
+        },
+        "reason": null
+      },
+      "0.50": {
+        "threshold": 0.35,
+        "calibration_point": {
+          "threshold": 0.35,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 638,
+          "fp": 38,
+          "fn": 96,
+          "object_f1": 0.9049645390070922,
+          "object_precision": 0.9437869822485208,
+          "pd": 0.8692098092643051,
+          "fppi": 0.05307262569832402,
+          "localization_error_px": 0.3165706367329125
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.35,
+        "calibration_point": {
+          "threshold": 0.35,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 638,
+          "fp": 38,
+          "fn": 96,
+          "object_f1": 0.9049645390070922,
+          "object_precision": 0.9437869822485208,
+          "pd": 0.8692098092643051,
+          "fppi": 0.05307262569832402,
+          "localization_error_px": 0.3165706367329125
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "fa9ddccb226282d73df4da736a3fe8f0fd8a207e000c317d06bee370b2efd737"
+  },
+  "yolo_scratch-e12": {
+    "thresholds": {
+      "0.01": {
+        "threshold": 0.6,
+        "calibration_point": {
+          "threshold": 0.6,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 376,
+          "fp": 4,
+          "fn": 358,
+          "object_f1": 0.6750448833034112,
+          "object_precision": 0.9894736842105263,
+          "pd": 0.5122615803814714,
+          "fppi": 0.00558659217877095,
+          "localization_error_px": 0.2783579039490754
+        },
+        "reason": null
+      },
+      "0.10": {
+        "threshold": 0.35,
+        "calibration_point": {
+          "threshold": 0.35,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 627,
+          "fp": 34,
+          "fn": 107,
+          "object_f1": 0.8989247311827957,
+          "object_precision": 0.9485627836611196,
+          "pd": 0.8542234332425068,
+          "fppi": 0.04748603351955307,
+          "localization_error_px": 0.31934861662866576
+        },
+        "reason": null
+      },
+      "0.50": {
+        "threshold": 0.35,
+        "calibration_point": {
+          "threshold": 0.35,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 627,
+          "fp": 34,
+          "fn": 107,
+          "object_f1": 0.8989247311827957,
+          "object_precision": 0.9485627836611196,
+          "pd": 0.8542234332425068,
+          "fppi": 0.04748603351955307,
+          "localization_error_px": 0.31934861662866576
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.35,
+        "calibration_point": {
+          "threshold": 0.35,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 627,
+          "fp": 34,
+          "fn": 107,
+          "object_f1": 0.8989247311827957,
+          "object_precision": 0.9485627836611196,
+          "pd": 0.8542234332425068,
+          "fppi": 0.04748603351955307,
+          "localization_error_px": 0.31934861662866576
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "9ecf3e925806ae5420bc69dea63cf0b6acb8c8a67fdf9e02e901ed05b1ee6958"
+  },
+  "yolo_coco-e08": {
+    "thresholds": {
+      "0.01": {
+        "threshold": 0.55,
+        "calibration_point": {
+          "threshold": 0.55,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 434,
+          "fp": 6,
+          "fn": 300,
+          "object_f1": 0.7393526405451448,
+          "object_precision": 0.9863636363636363,
+          "pd": 0.5912806539509536,
+          "fppi": 0.008379888268156424,
+          "localization_error_px": 0.28971709817311914
+        },
+        "reason": null
+      },
+      "0.10": {
+        "threshold": 0.25,
+        "calibration_point": {
+          "threshold": 0.25,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 678,
+          "fp": 55,
+          "fn": 56,
+          "object_f1": 0.9243353783231084,
+          "object_precision": 0.9249658935879945,
+          "pd": 0.9237057220708447,
+          "fppi": 0.07681564245810056,
+          "localization_error_px": 0.323394434053072
+        },
+        "reason": null
+      },
+      "0.50": {
+        "threshold": 0.25,
+        "calibration_point": {
+          "threshold": 0.25,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 678,
+          "fp": 55,
+          "fn": 56,
+          "object_f1": 0.9243353783231084,
+          "object_precision": 0.9249658935879945,
+          "pd": 0.9237057220708447,
+          "fppi": 0.07681564245810056,
+          "localization_error_px": 0.323394434053072
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.25,
+        "calibration_point": {
+          "threshold": 0.25,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 678,
+          "fp": 55,
+          "fn": 56,
+          "object_f1": 0.9243353783231084,
+          "object_precision": 0.9249658935879945,
+          "pd": 0.9237057220708447,
+          "fppi": 0.07681564245810056,
+          "localization_error_px": 0.323394434053072
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "0990bc40e18d122f0fbb1f7c55d6e7ae67227faedf3a30d1bc4a39bf2a7288b9"
+  },
+  "yolo_coco-e12": {
+    "thresholds": {
+      "0.01": {
+        "threshold": 0.5,
+        "calibration_point": {
+          "threshold": 0.5,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 449,
+          "fp": 7,
+          "fn": 285,
+          "object_f1": 0.7546218487394958,
+          "object_precision": 0.9846491228070176,
+          "pd": 0.611716621253406,
+          "fppi": 0.009776536312849162,
+          "localization_error_px": 0.28000370791661544
+        },
+        "reason": null
+      },
+      "0.10": {
+        "threshold": 0.3,
+        "calibration_point": {
+          "threshold": 0.3,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 637,
+          "fp": 33,
+          "fn": 97,
+          "object_f1": 0.9074074074074074,
+          "object_precision": 0.9507462686567164,
+          "pd": 0.8678474114441417,
+          "fppi": 0.046089385474860335,
+          "localization_error_px": 0.31157860605913246
+        },
+        "reason": null
+      },
+      "0.50": {
+        "threshold": 0.3,
+        "calibration_point": {
+          "threshold": 0.3,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 637,
+          "fp": 33,
+          "fn": 97,
+          "object_f1": 0.9074074074074074,
+          "object_precision": 0.9507462686567164,
+          "pd": 0.8678474114441417,
+          "fppi": 0.046089385474860335,
+          "localization_error_px": 0.31157860605913246
+        },
+        "reason": null
+      },
+      "1.00": {
+        "threshold": 0.3,
+        "calibration_point": {
+          "threshold": 0.3,
+          "tolerance_px": 3,
+          "images": 716,
+          "tp": 637,
+          "fp": 33,
+          "fn": 97,
+          "object_f1": 0.9074074074074074,
+          "object_precision": 0.9507462686567164,
+          "pd": 0.8678474114441417,
+          "fppi": 0.046089385474860335,
+          "localization_error_px": 0.31157860605913246
+        },
+        "reason": null
+      }
+    },
+    "calibration_receipt_sha256": "d307ed60ea0ef0c2e2e62e62930ce9ed888f3cb09fc113b8af091277dc025df6"
+  }
+}

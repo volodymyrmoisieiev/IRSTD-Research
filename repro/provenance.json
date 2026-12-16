@@ -1,0 +1,87 @@
+{
+  "configuration_sha256": "f14e353ba8e3a7137fef6992b35f0ed71764fc5a7bafc2d252319de17a2e3e33",
+  "official_configuration_sha256": "38d31b8e77ae0b05e711e7e083ec89ea9a5b8b7aeb391e3514f7ff68c74a0125",
+  "original_assets_sha256": "01ef6615338a2465ae97623e187cd7f1a3fd2afa312092f6e04ee34c1201d748",
+  "checkpoint_sha256": {
+    "unet-e12": "ef10d3efe948d59480d7f745576f1c2dc29f729e7675d9a5597587f7eb87339d",
+    "dnanet-e10": "0ef77bb816454c614c471fecb8aaea17e23a7622cd4f060954ba9a62a9089151",
+    "dnanet-e12": "c57ab5bf3e4683bcdbd5964fdbd56181083fd3f97e973bf907e70d6b617b2709",
+    "segformer_imagenet-e12": "0c5a154e860185e13180695ebdb408e080a6c9422bb79ed3eeb3d1fc77688891",
+    "yolo_scratch-e11": "61fa748b63ac6548c4a16d79f1c12952a017aaedbf9607b97be54bc0adacfabe",
+    "yolo_scratch-e12": "f9ee02e7ec1e22e49b8c0bc1c1f51e7746e38cf99904ec795c9b8f0644fe93a4",
+    "yolo_coco-e08": "222e31b22dc28be4a694630b87bc803152920cfb899cd453271fcb3901052dee",
+    "yolo_coco-e12": "fd5b699906dbc877779d42b2195dd26e1d8dc8eef32df7f0717ab90a01c9d89d"
+  },
+  "dataset_manifest_files": {
+    "metadata.json": {
+      "bytes": 2774,
+      "sha256": "56ad062c24635f81587f49312ac654bfc3faa6ddd70f3740930acf84f86291ba"
+    },
+    "manifest.csv": {
+      "bytes": 1938199,
+      "sha256": "05f06fa6a7c7668b2a7d822cbbe19a7e8176d2eb600e9e179c25f9e4f1501da0"
+    },
+    "objects.csv": {
+      "bytes": 424471,
+      "sha256": "d811680c02ae40bc850e4ab8611bfdff533a7e4972dea98872568871569e7340"
+    }
+  },
+  "dataset_archives": {
+    "IRSTD-1k": {
+      "archive": {
+        "filename": "IRSTD-1k-valid.zip",
+        "prefix": "IRSTD-1k/",
+        "bytes": 161398955,
+        "sha256": "04dd80a72594fe3452bd32b59c6cb07d14d9104a7d9b4f5549d6db04ee01ec77"
+      },
+      "manifest_members_byte_verified": 1832
+    },
+    "SIRST-V2": {
+      "archive": {
+        "filename": "open-sirst-v2-a927e5c67a7d2e22c7c96b54703ffe9ae01a1f35-local.zip",
+        "prefix": "open-sirst-v2-a927e5c67a7d2e22c7c96b54703ffe9ae01a1f35/",
+        "bytes": 444754169,
+        "sha256": "648231db53f8a3787b58bcd64c5dbd737e913440aaad5866566606fa81fe1903"
+      },
+      "manifest_members_byte_verified": 2048
+    },
+    "NUDT-SIRST": {
+      "archive": {
+        "filename": "NUDT-SIRST.zip",
+        "prefix": "",
+        "bytes": 44768677,
+        "sha256": "a7720a7d8eacbf8fc5d2e5f5556100ae594dbd62ac8ec04d8281fa8c2f319bb4"
+      },
+      "manifest_members_byte_verified": 2654
+    }
+  },
+  "dataset_empty_frames": {
+    "SIRST-V2": 510
+  },
+  "executed_notebook": {
+    "bytes": 167391,
+    "sha256": "ed70de1987dd9888c0d3075168ea4af4aeaaf79146dcdd1a0b12ab8ad2513770"
+  },
+  "original_verification_sha256": "18f5b739a0647033bf3371db92cca85aaff06992c7c1c5cb10a258dd146c6f06",
+  "processed": {
+    "irdst_e01_gpu_benchmark_samples_v1.csv": "732308ca4115f944c6f6cc51cf373f57807a4b65dc50977e31643ca9808a85d0",
+    "irdst_joint_confirmation_roles_s20261129_v1.csv": "f0185cb92ccca5e3b8151e7b653d16b5a0f0cea73ec3f1e622508c0090d5ed48",
+    "irdst_pilot_s2026.csv": "4284967422958a7ca77629a14b47da0b093eec042563f18ee901ae26978d62c9",
+    "irdst_real_manifest.csv": "854347f50f007f21bf0a3faf3bed6524144532486bc11df61ebcdba4846107c5",
+    "irdst_real_splits.csv": "39dcc1921e73db383876a579cafbda2656350f01a00a39229a4d29a403bcdcbc",
+    "irdst_segformer_development_s2026.csv": "acb60e9377a733350cbe99aa89f8e22e3a53306fc44fb094214c21e6ae8d00e2",
+    "external_test_v1/kaggle_boxes_manifest.csv": "a8145eee2fbf832ed8000b8be6cbf78cf8b2abf82eb21b2f306827d174fb0008",
+    "external_test_v1/manifest.csv": "05f06fa6a7c7668b2a7d822cbbe19a7e8176d2eb600e9e179c25f9e4f1501da0",
+    "external_test_v1/metadata.json": "56ad062c24635f81587f49312ac654bfc3faa6ddd70f3740930acf84f86291ba",
+    "external_test_v1/objects.csv": "d811680c02ae40bc850e4ab8611bfdff533a7e4972dea98872568871569e7340"
+  },
+  "fixtures": {
+    "38_Drive_Conditional_Write_CPU_Acceptance.ipynb": "d6ef46657b4cc3d9fbc0ca813db15ed17490adb387a422582d19951b9e0f57ab",
+    "e06-drive-writer-v1.4.3.zip": "59b7d929b544ec3e4a18060f2084950dae84d0822ed135d246dc7b7eaa0cbe61"
+  },
+  "private_packages": {
+    "v1.1.1/irstd-e01-full-colab-v1.1.1.zip": "1dc52b7c7defbe8a6f46ce30e4299b7023f6a266b0b5ed29825e594f3905092a",
+    "v1.2.1-candidate/e01-production-v1.2.1.zip": "dd4159604c946a43f08e80cdd29f13f7d621c6a8bfa8f0d0b57d7f802a088eeb",
+    "v1.3.3-dnanet-g18/e01-dnanet-g18-universal-v1.3.3.zip": "cc088420cace67e351dd8923f2807a1e3a8342fa8d81203504070b9f75324b0c"
+  }
+}

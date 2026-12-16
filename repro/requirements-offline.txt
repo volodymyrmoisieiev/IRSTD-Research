@@ -1,0 +1,6 @@
+numpy==2.4.6
+opencv-python-headless==4.14.0.94
+pandas==2.2.3
+matplotlib==3.10.0
+ipython==9.19.1
+Pillow==11.3.0

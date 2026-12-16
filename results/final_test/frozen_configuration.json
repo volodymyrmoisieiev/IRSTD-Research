@@ -1,0 +1,363 @@
+{
+  "implementation_sha256": "6f504e2a4664b6352f76567b65cafc965f074bdafc90644e82f6060be993e9f0",
+  "assets_sha256": "79e55906aa83f97493eecb23b49dba0473abe73f9f93c8ee67cea8404c140a7e",
+  "checkpoint_mode": "best_and_final",
+  "checkpoints": [
+    {
+      "id": "unet-e12",
+      "model": "unet",
+      "architecture": "unet",
+      "title": "U-Net Scratch",
+      "epoch": 12,
+      "sequence": 41,
+      "generation": "fa92f6734d404893b219a4d452cd46d0",
+      "run_id": "full-e01-unet-base32-s2026",
+      "member": "weights/unet-e12.pt",
+      "source": "checkpoints/unet/full/E01/full-e01-unet-base32-s2026/epoch_archive/fa92f6734d404893b219a4d452cd46d0.pt",
+      "bytes": 93441979,
+      "sha256": "ef10d3efe948d59480d7f745576f1c2dc29f729e7675d9a5597587f7eb87339d",
+      "aliases": [
+        "best",
+        "final"
+      ]
+    },
+    {
+      "id": "dnanet-e10",
+      "model": "dnanet",
+      "architecture": "dnanet",
+      "title": "DNANet Scratch",
+      "epoch": 10,
+      "sequence": 102,
+      "generation": "b6acd51256074ed18393743d87e0bf60",
+      "run_id": "full-e01-dnanet-reference-ds-s2026",
+      "member": "weights/dnanet-e10.pt",
+      "source": "checkpoints/dnanet/full/E01/full-e01-dnanet-reference-ds-s2026/g18-bf16-v1/best.pt",
+      "bytes": 57150993,
+      "sha256": "0ef77bb816454c614c471fecb8aaea17e23a7622cd4f060954ba9a62a9089151",
+      "aliases": [
+        "best"
+      ]
+    },
+    {
+      "id": "dnanet-e12",
+      "model": "dnanet",
+      "architecture": "dnanet",
+      "title": "DNANet Scratch",
+      "epoch": 12,
+      "sequence": 122,
+      "generation": "7b74426d715a42a4bb984cfff126bef0",
+      "run_id": "full-e01-dnanet-reference-ds-s2026",
+      "member": "weights/dnanet-e12.pt",
+      "source": "checkpoints/dnanet/full/E01/full-e01-dnanet-reference-ds-s2026/g18-bf16-v1/last.pt",
+      "bytes": 57168657,
+      "sha256": "c57ab5bf3e4683bcdbd5964fdbd56181083fd3f97e973bf907e70d6b617b2709",
+      "aliases": [
+        "final"
+      ]
+    },
+    {
+      "id": "segformer_imagenet-e12",
+      "model": "segformer_imagenet",
+      "architecture": "segformer",
+      "title": "SegFormer-B0 ImageNet Fine-Tuning",
+      "epoch": 12,
+      "sequence": 109,
+      "generation": "32558d1a7ebd42e3935478801c2bd4ad",
+      "run_id": "full-segformer-b0-imagenet1k-ft-s2026",
+      "member": "weights/segformer_imagenet-e12.pt",
+      "source": "checkpoints/supplementary/E06/runs/full-segformer-b0-imagenet1k-ft-s2026/recovery-lineages/g10-fusion-bn-fp32-v1-gpu-t4-118f4dc28d084939a88e3196707e8b8a/manual/generations/generations/32558d1a7ebd42e3935478801c2bd4ad.pt",
+      "bytes": 45046157,
+      "sha256": "0c5a154e860185e13180695ebdb408e080a6c9422bb79ed3eeb3d1fc77688891",
+      "aliases": [
+        "best",
+        "final"
+      ]
+    },
+    {
+      "id": "yolo_scratch-e11",
+      "model": "yolo_scratch",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 Scratch",
+      "epoch": 11,
+      "sequence": 47,
+      "generation": "8f1b0fbc834d4a3abf1a468f31432885",
+      "run_id": "e02-scratch-s2026-01",
+      "member": "weights/yolo_scratch-e11.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-scratch-s2026-01/checkpoints/generations/8f1b0fbc834d4a3abf1a468f31432885.pt",
+      "bytes": 31277206,
+      "sha256": "61fa748b63ac6548c4a16d79f1c12952a017aaedbf9607b97be54bc0adacfabe",
+      "aliases": [
+        "best"
+      ]
+    },
+    {
+      "id": "yolo_scratch-e12",
+      "model": "yolo_scratch",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 Scratch",
+      "epoch": 12,
+      "sequence": 52,
+      "generation": "8bd218969a37431c868d7ab47a4a2888",
+      "run_id": "e02-scratch-s2026-01",
+      "member": "weights/yolo_scratch-e12.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-scratch-s2026-01/checkpoints/generations/8bd218969a37431c868d7ab47a4a2888.pt",
+      "bytes": 31290390,
+      "sha256": "f9ee02e7ec1e22e49b8c0bc1c1f51e7746e38cf99904ec795c9b8f0644fe93a4",
+      "aliases": [
+        "final"
+      ]
+    },
+    {
+      "id": "yolo_coco-e08",
+      "model": "yolo_coco",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 COCO Fine-Tuning",
+      "epoch": 8,
+      "sequence": 36,
+      "generation": "e31613f12b7347eab9fa21acbd8499c9",
+      "run_id": "e02-coco-ft-s2026-01",
+      "member": "weights/yolo_coco-e08.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-coco-ft-s2026-01/checkpoints/generations/e31613f12b7347eab9fa21acbd8499c9.pt",
+      "bytes": 31237526,
+      "sha256": "222e31b22dc28be4a694630b87bc803152920cfb899cd453271fcb3901052dee",
+      "aliases": [
+        "best"
+      ]
+    },
+    {
+      "id": "yolo_coco-e12",
+      "model": "yolo_coco",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 COCO Fine-Tuning",
+      "epoch": 12,
+      "sequence": 52,
+      "generation": "7eb02fbd0ea8419ab7b9d91e68f477be",
+      "run_id": "e02-coco-ft-s2026-01",
+      "member": "weights/yolo_coco-e12.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-coco-ft-s2026-01/checkpoints/generations/7eb02fbd0ea8419ab7b9d91e68f477be.pt",
+      "bytes": 31290070,
+      "sha256": "fd5b699906dbc877779d42b2195dd26e1d8dc8eef32df7f0717ab90a01c9d89d",
+      "aliases": [
+        "final"
+      ]
+    }
+  ],
+  "runtime": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "numpy": "2.4.6",
+    "opencv": "4.14.0",
+    "pillow": "11.3.0",
+    "deterministic_algorithms": true,
+    "precision": "FP32",
+    "cpu_threads": 4,
+    "opencv_threads": 1,
+    "gpu": "NVIDIA L4",
+    "cuda": "13.0",
+    "driver": "580.82.07",
+    "cudnn": 92801,
+    "tf32": false,
+    "cublas_workspace_config": ":4096:8",
+    "ultralytics": {
+      "ultralytics": "8.4.214",
+      "ultralytics-thop": "2.2.4",
+      "nvidia-ml-py": "12.575.51",
+      "ultralytics-platform": "0.1.102"
+    }
+  },
+  "protocol_sha256": "52c364762c32f04f2f18b360a0384013370ed048c333f3754b4c94a64d739f4e",
+  "dataset": {
+    "parent_sha256": "39dcc1921e73db383876a579cafbda2656350f01a00a39229a4d29a403bcdcbc",
+    "overlay_sha256": "f0185cb92ccca5e3b8151e7b653d16b5a0f0cea73ec3f1e622508c0090d5ed48",
+    "confirmation": {
+      "role": "joint_independent_confirmation",
+      "consumed": true,
+      "completed_at_utc": "2026-11-29T01:14:04+00:00",
+      "confirmation_access_sha256": "a441b84b3c52761a1021b48523c17d086a09ce8db16a2223de01faaf114b773a",
+      "cohort_freeze_sha256": "173900c62934133912d435ea4e81d347089e7d2ab9a5d6357da5d1a69ffa7611",
+      "threshold_freeze_sha256": "71dcea86ca2a464cd9b6324ab9de030f1eef8ccb200a1b0dd08877b934106a27",
+      "frame_count": 320,
+      "target_count": 328,
+      "confirmation_scoring_forwards": 960,
+      "asset_verification_s": 6.14603630000056,
+      "confirmation_elapsed_s": 165.09834350000165,
+      "optimizer_updates": 0,
+      "official_test_assets_opened": false,
+      "clean_test_assets_opened": false,
+      "full_calibration_assets_opened": false,
+      "full_holdout_assets_opened": false,
+      "file_sha256": {
+        "confirmation_per_frame.csv": "9e02a28bd8b1c4e1ec183cd8ee23027f4749d9f86a894af067b682a70cb6051f",
+        "confirmation_target_outcomes.csv": "fd2c819ad60f0c1587f68a5cb378e965a19affc04cdd2ef616ea13aa574a551a",
+        "confirmation_fp_locations.csv": "b992071ba3822330581a189d4c8628ad5c26fcf999ff1cf374740490b220fd6d",
+        "confirmation_runtime.csv": "575bbbe70aead5c4b9cc4640a584c6caf5f5010f8af2c3cd301c7f3ecf2c9478",
+        "confirmation_assets.csv": "1ce03ccb7f3ce7c80d5b433277c3a8fd540f3e7b5bf0ef076ead370a2b22ef24",
+        "confirmation_binary_masks.npz": "b80381add7274e9ad8a56cb1b623a015379db46d17d4bbd036a1bbb7474747bc"
+      }
+    },
+    "confirmation_file_sha256": "27d80651ddc009e2dfec3b062fbf1fab89a100b23adeab2c367ceb81e0b52c54",
+    "roles": {
+      "full_epoch_selection": {
+        "frames": 3020,
+        "targets": 3114,
+        "ordered_sha256": "9f83106eaaadb8eb1937f637857b0e483e78385b03c9da55a1e4b38f7388dd4c"
+      },
+      "full_train": {
+        "frames": 27038,
+        "targets": 27832,
+        "ordered_sha256": "df8681fd727908ec1748802db364f069f1d0c175e3dc5abc2df897944d522802"
+      },
+      "joint_independent_confirmation": {
+        "frames": 320,
+        "targets": 328,
+        "ordered_sha256": "c68bddf32863b5bdeb2043f092395b2bbcb3473d3e68f910ceb4ffdd35b76071"
+      },
+      "full_calibration": {
+        "frames": 716,
+        "targets": 734,
+        "ordered_sha256": "41ff84cc22f973962963f00a64b887f9c8e83e560c937f5dc6f07b5d225c43f0"
+      },
+      "full_holdout": {
+        "frames": 716,
+        "targets": 736,
+        "ordered_sha256": "f17558043b4cac878f67ad41999f79a8455fcb1b863f3770fb7d17dc7186cd70"
+      },
+      "official_test": {
+        "frames": 8130,
+        "targets": 8341,
+        "ordered_sha256": "30840f3ab490a9a716f938428ee2c3cb1b62d4db5a76ff57a081fca3e9f37974"
+      },
+      "clean_test": {
+        "frames": 7954,
+        "targets": 8165,
+        "ordered_sha256": "e8decc69b89937dfc9917d8daa85916245937cb070f04325ee690c457a0b3c5c"
+      }
+    }
+  },
+  "dataset_source": "/content/drive/MyDrive/IRSTD-Research/data/raw/IRDST/IRDST_real",
+  "random_seed": 2026,
+  "inference_batch": 1,
+  "preprocessing": "single uint8 IR / 255; bottom/right zero padding to 32; original valid area",
+  "segmentation": "FP32 sigmoid; DNANet fused head; SegFormer native reconstruction and stored BN8",
+  "detector": {
+    "nms": false,
+    "branch": "one2one",
+    "floor": 0.001,
+    "cap": 300,
+    "postprocessing": "canonical P2 geometry and stable rank from notebook 08"
+  },
+  "evaluation": {
+    "primary_tolerance_px": 3,
+    "sensitivity_px": [
+      1,
+      5
+    ],
+    "matching": "eligible <= tolerance; max cardinality, min distance, stable lexicographic tie",
+    "mask_components": "8-connected SAUF, row-major order",
+    "selection": "calibration only; TP>0, cap, max unrounded F1, lower FPPI and threshold",
+    "policy": {
+      "thresholds": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8,
+        0.85,
+        0.9,
+        0.95,
+        0.96,
+        0.97,
+        0.98,
+        0.99,
+        0.995,
+        0.999
+      ],
+      "fppi_caps": [
+        0.01,
+        0.1,
+        0.5,
+        1.0
+      ],
+      "primary_tolerance_px": 3,
+      "diagnostic_tolerances_px": [
+        1,
+        5
+      ],
+      "fixed_threshold": 0.5
+    },
+    "yolo_grid_extension": [
+      0.001,
+      0.002,
+      0.005,
+      0.01,
+      0.02
+    ],
+    "AP": "single-class continuous IoU; 101-point interpolated AP"
+  },
+  "benchmark": {
+    "enabled": true,
+    "warmup_per_shape": 10,
+    "bench_keys": [
+      "train/00012559",
+      "train/00001737",
+      "train/00017524",
+      "train/00011813",
+      "train/00027053",
+      "train/00002846",
+      "train/00014103",
+      "train/00009974",
+      "train/00020851",
+      "train/00016951",
+      "train/00021169",
+      "train/00018513",
+      "train/00031139",
+      "train/00025327",
+      "train/00012347",
+      "train/00016650",
+      "train/00011644",
+      "train/00007065",
+      "train/00030039",
+      "train/00017551",
+      "train/00021909",
+      "train/00019913",
+      "train/00028567",
+      "train/00024655",
+      "train/00003974",
+      "train/00022518",
+      "train/00000707",
+      "train/00028277",
+      "train/00021324",
+      "train/00005160",
+      "train/00007373",
+      "train/00016910",
+      "train/00024757",
+      "train/00020414",
+      "train/00028263",
+      "train/00023124",
+      "train/00032123",
+      "train/00016457",
+      "train/00016009",
+      "train/00031144",
+      "train/00019429",
+      "train/00023567",
+      "train/00027380",
+      "train/00030420",
+      "train/00012515",
+      "train/00016395"
+    ],
+    "manifest_sha256": "732308ca4115f944c6f6cc51cf373f57807a4b65dc50977e31643ca9808a85d0"
+  },
+  "save_predictions": true,
+  "save_metrics": true
+}

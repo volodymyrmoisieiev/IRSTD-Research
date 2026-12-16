@@ -1,0 +1,25 @@
+{
+  "yolo-scratch": {
+    "experiment": "E02", "architecture_name": "YOLO26n-P2", "initialization_mode": "native scratch",
+    "run_prefix": "e02-scratch-", "example_run_id": "e02-scratch-s2026-01",
+    "physical_batch_size": 2, "accumulation_steps": 2,
+    "amp": true, "amp_initial_scale": 128, "validation_amp": false, "validation_batch_size": 1,
+    "learning_rate": 0.001, "weight_decay": 0.0005
+  },
+  "yolo-coco": {
+    "experiment": "E02", "architecture_name": "YOLO26n-P2", "initialization_mode": "partial COCO transfer",
+    "run_prefix": "e02-coco-ft-", "example_run_id": "e02-coco-ft-s2026-01",
+    "physical_batch_size": 2, "accumulation_steps": 2,
+    "amp": true, "amp_initial_scale": 128, "validation_amp": false, "validation_batch_size": 1,
+    "learning_rate": 0.001, "weight_decay": 0.0005, "weight": "models/yolo26n-coco-v8.4.0.pt"
+  },
+  "segformer-imagenet": {
+    "experiment": "E06", "architecture_name": "SegFormer-B0", "initialization_mode": "ImageNet-1K MiT-B0 encoder",
+    "run_prefix": "full-segformer-b0-imagenet1k-ft-", "example_run_id": "full-segformer-b0-imagenet1k-ft-s2026",
+    "physical_batch_size": 1, "accumulation_steps": 4,
+    "amp": true, "amp_initial_scale": 128, "validation_amp": false, "validation_batch_size": 1,
+    "learning_rate": 0.0003, "weight_decay": 0.0001,
+    "weight": "mit-b0-imagenet1k-e60a9a0.bin",
+    "mapping_sha256": "88c2d0931d83e89e2ab19d1826ef7fd5d59078efe3e66f7f358a8f221f7e61a3"
+  }
+}

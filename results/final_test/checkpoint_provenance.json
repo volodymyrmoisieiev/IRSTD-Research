@@ -1,0 +1,140 @@
+[
+  {
+    "id": "unet-e12",
+    "model": "unet",
+    "architecture": "unet",
+    "title": "U-Net Scratch",
+    "epoch": 12,
+    "sequence": 41,
+    "generation": "fa92f6734d404893b219a4d452cd46d0",
+    "run_id": "full-e01-unet-base32-s2026",
+    "member": "weights/unet-e12.pt",
+    "source": "checkpoints/unet/full/E01/full-e01-unet-base32-s2026/epoch_archive/fa92f6734d404893b219a4d452cd46d0.pt",
+    "bytes": 93441979,
+    "sha256": "ef10d3efe948d59480d7f745576f1c2dc29f729e7675d9a5597587f7eb87339d",
+    "aliases": [
+      "best",
+      "final"
+    ]
+  },
+  {
+    "id": "dnanet-e10",
+    "model": "dnanet",
+    "architecture": "dnanet",
+    "title": "DNANet Scratch",
+    "epoch": 10,
+    "sequence": 102,
+    "generation": "b6acd51256074ed18393743d87e0bf60",
+    "run_id": "full-e01-dnanet-reference-ds-s2026",
+    "member": "weights/dnanet-e10.pt",
+    "source": "checkpoints/dnanet/full/E01/full-e01-dnanet-reference-ds-s2026/g18-bf16-v1/best.pt",
+    "bytes": 57150993,
+    "sha256": "0ef77bb816454c614c471fecb8aaea17e23a7622cd4f060954ba9a62a9089151",
+    "aliases": [
+      "best"
+    ]
+  },
+  {
+    "id": "dnanet-e12",
+    "model": "dnanet",
+    "architecture": "dnanet",
+    "title": "DNANet Scratch",
+    "epoch": 12,
+    "sequence": 122,
+    "generation": "7b74426d715a42a4bb984cfff126bef0",
+    "run_id": "full-e01-dnanet-reference-ds-s2026",
+    "member": "weights/dnanet-e12.pt",
+    "source": "checkpoints/dnanet/full/E01/full-e01-dnanet-reference-ds-s2026/g18-bf16-v1/last.pt",
+    "bytes": 57168657,
+    "sha256": "c57ab5bf3e4683bcdbd5964fdbd56181083fd3f97e973bf907e70d6b617b2709",
+    "aliases": [
+      "final"
+    ]
+  },
+  {
+    "id": "segformer_imagenet-e12",
+    "model": "segformer_imagenet",
+    "architecture": "segformer",
+    "title": "SegFormer-B0 ImageNet Fine-Tuning",
+    "epoch": 12,
+    "sequence": 109,
+    "generation": "32558d1a7ebd42e3935478801c2bd4ad",
+    "run_id": "full-segformer-b0-imagenet1k-ft-s2026",
+    "member": "weights/segformer_imagenet-e12.pt",
+    "source": "checkpoints/supplementary/E06/runs/full-segformer-b0-imagenet1k-ft-s2026/recovery-lineages/g10-fusion-bn-fp32-v1-gpu-t4-118f4dc28d084939a88e3196707e8b8a/manual/generations/generations/32558d1a7ebd42e3935478801c2bd4ad.pt",
+    "bytes": 45046157,
+    "sha256": "0c5a154e860185e13180695ebdb408e080a6c9422bb79ed3eeb3d1fc77688891",
+    "aliases": [
+      "best",
+      "final"
+    ]
+  },
+  {
+    "id": "yolo_scratch-e11",
+    "model": "yolo_scratch",
+    "architecture": "yolo",
+    "title": "YOLO26n-P2 Scratch",
+    "epoch": 11,
+    "sequence": 47,
+    "generation": "8f1b0fbc834d4a3abf1a468f31432885",
+    "run_id": "e02-scratch-s2026-01",
+    "member": "weights/yolo_scratch-e11.pt",
+    "source": "checkpoints/supplementary/E02/runs/e02-scratch-s2026-01/checkpoints/generations/8f1b0fbc834d4a3abf1a468f31432885.pt",
+    "bytes": 31277206,
+    "sha256": "61fa748b63ac6548c4a16d79f1c12952a017aaedbf9607b97be54bc0adacfabe",
+    "aliases": [
+      "best"
+    ]
+  },
+  {
+    "id": "yolo_scratch-e12",
+    "model": "yolo_scratch",
+    "architecture": "yolo",
+    "title": "YOLO26n-P2 Scratch",
+    "epoch": 12,
+    "sequence": 52,
+    "generation": "8bd218969a37431c868d7ab47a4a2888",
+    "run_id": "e02-scratch-s2026-01",
+    "member": "weights/yolo_scratch-e12.pt",
+    "source": "checkpoints/supplementary/E02/runs/e02-scratch-s2026-01/checkpoints/generations/8bd218969a37431c868d7ab47a4a2888.pt",
+    "bytes": 31290390,
+    "sha256": "f9ee02e7ec1e22e49b8c0bc1c1f51e7746e38cf99904ec795c9b8f0644fe93a4",
+    "aliases": [
+      "final"
+    ]
+  },
+  {
+    "id": "yolo_coco-e08",
+    "model": "yolo_coco",
+    "architecture": "yolo",
+    "title": "YOLO26n-P2 COCO Fine-Tuning",
+    "epoch": 8,
+    "sequence": 36,
+    "generation": "e31613f12b7347eab9fa21acbd8499c9",
+    "run_id": "e02-coco-ft-s2026-01",
+    "member": "weights/yolo_coco-e08.pt",
+    "source": "checkpoints/supplementary/E02/runs/e02-coco-ft-s2026-01/checkpoints/generations/e31613f12b7347eab9fa21acbd8499c9.pt",
+    "bytes": 31237526,
+    "sha256": "222e31b22dc28be4a694630b87bc803152920cfb899cd453271fcb3901052dee",
+    "aliases": [
+      "best"
+    ]
+  },
+  {
+    "id": "yolo_coco-e12",
+    "model": "yolo_coco",
+    "architecture": "yolo",
+    "title": "YOLO26n-P2 COCO Fine-Tuning",
+    "epoch": 12,
+    "sequence": 52,
+    "generation": "7eb02fbd0ea8419ab7b9d91e68f477be",
+    "run_id": "e02-coco-ft-s2026-01",
+    "member": "weights/yolo_coco-e12.pt",
+    "source": "checkpoints/supplementary/E02/runs/e02-coco-ft-s2026-01/checkpoints/generations/7eb02fbd0ea8419ab7b9d91e68f477be.pt",
+    "bytes": 31290070,
+    "sha256": "fd5b699906dbc877779d42b2195dd26e1d8dc8eef32df7f0717ab90a01c9d89d",
+    "aliases": [
+      "final"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+# Install in the selected environment after checking the frozen runtime fingerprint policy.
+# PyTorch comes from the CUDA-compatible Colab/PyTorch runtime, not this pip file.
+numpy>=1.26,<3
+pandas>=2.2,<4
+Pillow>=10,<14
+opencv-python-headless>=4.8,<6
+matplotlib>=3.8,<4
+tqdm>=4.66,<5
+ipython>=8,<10

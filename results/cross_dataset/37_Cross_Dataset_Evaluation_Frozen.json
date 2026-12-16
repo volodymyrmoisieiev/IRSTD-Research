@@ -1,0 +1,464 @@
+{
+  "schema": 1,
+  "role": "external_test",
+  "version": "external_test_v1",
+  "official_test": {
+    "configuration_id": "38d31b8e77ae0b05e711e7e083ec89ea9a5b8b7aeb391e3514f7ff68c74a0125",
+    "notebook_sha256": "fd60c9419967e313c8fd6a59e6381352632ec4a8eeff5224797be75f1e2be509",
+    "checkpoint_archive": {
+      "path": "IRSTD-Full/27_All_Models_Final_Test_Assets.zip",
+      "bytes": 381482116,
+      "sha256": "79e55906aa83f97493eecb23b49dba0473abe73f9f93c8ee67cea8404c140a7e"
+    },
+    "reference_runtime": {
+      "python": "3.13.16",
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "opencv": "4.14.0",
+      "pillow": "11.3.0",
+      "deterministic_algorithms": true,
+      "precision": "FP32",
+      "cpu_threads": 4,
+      "opencv_threads": 1,
+      "gpu": "NVIDIA L4",
+      "cuda": "13.0",
+      "driver": "580.82.07",
+      "cudnn": 92801,
+      "tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "ultralytics": {
+        "ultralytics": "8.4.214",
+        "ultralytics-thop": "2.2.4",
+        "nvidia-ml-py": "12.575.51",
+        "ultralytics-platform": "0.1.102"
+      }
+    }
+  },
+  "assets": {
+    "filename": "37_Cross_Dataset_Evaluation_Assets.zip",
+    "bytes": 293891,
+    "sha256": "01ef6615338a2465ae97623e187cd7f1a3fd2afa312092f6e04ee34c1201d748",
+    "files": {
+      "EXPERIMENT_PROTOCOL.md": {
+        "bytes": 72149,
+        "sha256": "52c364762c32f04f2f18b360a0384013370ed048c333f3754b4c94a64d739f4e"
+      },
+      "notebooks/02_Preprocessing.ipynb": {
+        "bytes": 92702,
+        "sha256": "9d5de7e0656b11a5f8e45478bd65b1076bd55ab36cfa857ce7ce579db3a36470"
+      },
+      "notebooks/05_UNet.ipynb": {
+        "bytes": 106767,
+        "sha256": "fe6f9f919455535a5a36cfd34fd358e7c6ec8a8f2326f83ce591ca52b5c77510"
+      },
+      "notebooks/06_DNANet.ipynb": {
+        "bytes": 125927,
+        "sha256": "bc495e0a056b5029819b3eedad8bf6f35998c3cf77fb8619378258e245558621"
+      },
+      "notebooks/07_SegFormer.ipynb": {
+        "bytes": 136421,
+        "sha256": "6bdf1a9b733a0e74a24c87a04b0585909e33ad073ab022462feaeaed673d38c3"
+      },
+      "notebooks/08_YOLO.ipynb": {
+        "bytes": 113920,
+        "sha256": "484cfc65b10751ee048990faf7b546c8a72b8d3d943f7dd078c74c431b502ae5"
+      },
+      "notebooks/30_E02_YOLO_Baseline.ipynb": {
+        "bytes": 51816,
+        "sha256": "acaf6d21766aac42b015e1047e708466bf89daffae7a7db41fa91701763b65e0"
+      },
+      "notebooks/drive_conditional.py": {
+        "bytes": 17234,
+        "sha256": "d60ec10878a372868431e302faa00a3a27ee7374e106f3f3a5a58ead00a79dd7"
+      },
+      "notebooks/e01_colab_data.py": {
+        "bytes": 10778,
+        "sha256": "07fb62a0b2987ee7e1b8302bee8bc58dfe56057ba1b39aaa489992e3c7c6e70d"
+      },
+      "notebooks/e01_colab_launch.py": {
+        "bytes": 24200,
+        "sha256": "8d9e80291f420d4ffe576e54ffe6b89dac2cfe9a5599729c02cf594d954d2aa5"
+      },
+      "notebooks/e01_colab_manual.py": {
+        "bytes": 6071,
+        "sha256": "9e5f1ef851908946898413abdb88cb44cf804015d513742d36812042ee1aed25"
+      },
+      "notebooks/e01_colab_package.py": {
+        "bytes": 1891,
+        "sha256": "f5923c363e6c17334414a81255406f55ad60567a29d27a8fada83eb6ff9a7809"
+      },
+      "notebooks/e01_colab_preflight.py": {
+        "bytes": 25489,
+        "sha256": "66c24e4d791c1294b4bdb2dd64c24e1e894600dbe596a4d42371ece58762c1a6"
+      },
+      "notebooks/e01_colab_production.py": {
+        "bytes": 24724,
+        "sha256": "3e329604e29eadd715278e31602550c3d3585ef900ebc13e64c4213627cc1669"
+      },
+      "notebooks/e01_colab_registry.py": {
+        "bytes": 15008,
+        "sha256": "6fc51ae2e4a580c51eee1407e418fa995708c770993a63c085869e983ede70d8"
+      },
+      "notebooks/e01_colab_remote.py": {
+        "bytes": 13941,
+        "sha256": "180a0fe0cc9b283a759e5211cfb3e077af9c27c3ed999610ba0455c0d502fb66"
+      },
+      "notebooks/e01_full_checkpoints.py": {
+        "bytes": 17018,
+        "sha256": "aaf2d10c02b8a38d33bc47a9617e10017896b0029f5d9c5ca034843288d72a3b"
+      },
+      "notebooks/e01_full_policy.json": {
+        "bytes": 2141,
+        "sha256": "690c01704ee31d1639be7a2cb0076169e2b02c9f9091f8fac567ba57502a13bf"
+      },
+      "notebooks/e01_full_protocol.py": {
+        "bytes": 15899,
+        "sha256": "0285d3610ca9cfa50b9ddab4ef6bc777b92eaacfd39dd8f32dcdb956e7ff2e6e"
+      },
+      "notebooks/e01_full_training.py": {
+        "bytes": 29819,
+        "sha256": "ddaaba1c2e0812d8bea338c2ceacfc95bf0058713772ff8207d05573d9a5a05b"
+      },
+      "notebooks/e02_yolo_transfer.py": {
+        "bytes": 6900,
+        "sha256": "2d1abc262edfcf07fb1c4e217b605d4959d06f1a218ef3ce838c2e41ad4fafb1"
+      },
+      "notebooks/external_test_data.py": {
+        "bytes": 3732,
+        "sha256": "d4192d786bd8915f430ba2e5de0bbe9f7e7bec220150150cc5e483919d5b9680"
+      },
+      "notebooks/model_reporting.py": {
+        "bytes": 42791,
+        "sha256": "327be7f27c0a50f2acfe61e7860516d8af863d34c588344227b9f178d14c53ee"
+      },
+      "notebooks/pilot_data.py": {
+        "bytes": 11077,
+        "sha256": "62e640e7a0b0d56b060a0fb764d6aef09023f450841c264b1a06a700ae64b038"
+      },
+      "notebooks/segformer_bn.py": {
+        "bytes": 4589,
+        "sha256": "b99127e5ab6238f966facdede08482bb6ae7ca4a87b818e88fc55d2ab8781d9b"
+      },
+      "notebooks/segformer_transfer.py": {
+        "bytes": 6708,
+        "sha256": "eea931f47c9cac4d5d15fc6be350f6a973684fd281e4f3291df130e3227d2ed0"
+      },
+      "notebooks/supplementary_config.json": {
+        "bytes": 1457,
+        "sha256": "e5e3cb23301d1dbad48898f0480b7eb05665f1b29ba6130918163709384edf4f"
+      },
+      "notebooks/supplementary_training.py": {
+        "bytes": 16386,
+        "sha256": "58c84dd19007970ce8286a8cf8c400195cbfd2526b3bcc8c5240f7fa17f30118"
+      },
+      "notebooks/training_state.py": {
+        "bytes": 34064,
+        "sha256": "14d9774edb27c91f7dd845010051831368341238dd9ff28c8fc66a6c7c1bbe60"
+      },
+      "official/frozen_configuration.json": {
+        "bytes": 11978,
+        "sha256": "abf10b69078fbed1ceb32682730d5b4a4dd3f4c011be750bd8f365c5fffb8cee"
+      },
+      "official/frozen_operating_points.json": {
+        "bytes": 19094,
+        "sha256": "1f3f54cd500cebf343fecfc69a2d4b7cac2808409c6bc3992d9b8d7d0163f683"
+      }
+    }
+  },
+  "data": {
+    "manifest_dir": "data/processed/external_test_v1",
+    "files": {
+      "metadata.json": {
+        "bytes": 2774,
+        "sha256": "56ad062c24635f81587f49312ac654bfc3faa6ddd70f3740930acf84f86291ba"
+      },
+      "manifest.csv": {
+        "bytes": 1938199,
+        "sha256": "05f06fa6a7c7668b2a7d822cbbe19a7e8176d2eb600e9e179c25f9e4f1501da0"
+      },
+      "objects.csv": {
+        "bytes": 424471,
+        "sha256": "d811680c02ae40bc850e4ab8611bfdff533a7e4972dea98872568871569e7340"
+      }
+    },
+    "archives": {
+      "IRSTD-1k": {
+        "filename": "IRSTD-1k-valid.zip",
+        "prefix": "IRSTD-1k/",
+        "bytes": 161398955,
+        "sha256": "04dd80a72594fe3452bd32b59c6cb07d14d9104a7d9b4f5549d6db04ee01ec77"
+      },
+      "SIRST-V2": {
+        "filename": "open-sirst-v2-a927e5c67a7d2e22c7c96b54703ffe9ae01a1f35-local.zip",
+        "prefix": "open-sirst-v2-a927e5c67a7d2e22c7c96b54703ffe9ae01a1f35/",
+        "bytes": 444754169,
+        "sha256": "648231db53f8a3787b58bcd64c5dbd737e913440aaad5866566606fa81fe1903"
+      },
+      "NUDT-SIRST": {
+        "filename": "NUDT-SIRST.zip",
+        "prefix": "",
+        "bytes": 44768677,
+        "sha256": "a7720a7d8eacbf8fc5d2e5f5556100ae594dbd62ac8ec04d8281fa8c2f319bb4"
+      }
+    },
+    "frames": 3267,
+    "objects": 3852,
+    "expected": {
+      "IRSTD-1k": {
+        "frames": 916,
+        "objects": 1341
+      },
+      "SIRST-V2": {
+        "frames": 1024,
+        "objects": 648
+      },
+      "NUDT-SIRST": {
+        "frames": 1327,
+        "objects": 1863
+      }
+    },
+    "empty_frames": 510,
+    "native_pixels": 856036323
+  },
+  "checkpoints": [
+    {
+      "id": "unet-e12",
+      "model": "unet",
+      "architecture": "unet",
+      "title": "U-Net Scratch",
+      "epoch": 12,
+      "sequence": 41,
+      "generation": "fa92f6734d404893b219a4d452cd46d0",
+      "run_id": "full-e01-unet-base32-s2026",
+      "member": "weights/unet-e12.pt",
+      "source": "checkpoints/unet/full/E01/full-e01-unet-base32-s2026/epoch_archive/fa92f6734d404893b219a4d452cd46d0.pt",
+      "bytes": 93441979,
+      "sha256": "ef10d3efe948d59480d7f745576f1c2dc29f729e7675d9a5597587f7eb87339d",
+      "aliases": [
+        "best",
+        "final"
+      ]
+    },
+    {
+      "id": "dnanet-e10",
+      "model": "dnanet",
+      "architecture": "dnanet",
+      "title": "DNANet Scratch",
+      "epoch": 10,
+      "sequence": 102,
+      "generation": "b6acd51256074ed18393743d87e0bf60",
+      "run_id": "full-e01-dnanet-reference-ds-s2026",
+      "member": "weights/dnanet-e10.pt",
+      "source": "checkpoints/dnanet/full/E01/full-e01-dnanet-reference-ds-s2026/g18-bf16-v1/best.pt",
+      "bytes": 57150993,
+      "sha256": "0ef77bb816454c614c471fecb8aaea17e23a7622cd4f060954ba9a62a9089151",
+      "aliases": [
+        "best"
+      ]
+    },
+    {
+      "id": "dnanet-e12",
+      "model": "dnanet",
+      "architecture": "dnanet",
+      "title": "DNANet Scratch",
+      "epoch": 12,
+      "sequence": 122,
+      "generation": "7b74426d715a42a4bb984cfff126bef0",
+      "run_id": "full-e01-dnanet-reference-ds-s2026",
+      "member": "weights/dnanet-e12.pt",
+      "source": "checkpoints/dnanet/full/E01/full-e01-dnanet-reference-ds-s2026/g18-bf16-v1/last.pt",
+      "bytes": 57168657,
+      "sha256": "c57ab5bf3e4683bcdbd5964fdbd56181083fd3f97e973bf907e70d6b617b2709",
+      "aliases": [
+        "final"
+      ]
+    },
+    {
+      "id": "segformer_imagenet-e12",
+      "model": "segformer_imagenet",
+      "architecture": "segformer",
+      "title": "SegFormer-B0 ImageNet Fine-Tuning",
+      "epoch": 12,
+      "sequence": 109,
+      "generation": "32558d1a7ebd42e3935478801c2bd4ad",
+      "run_id": "full-segformer-b0-imagenet1k-ft-s2026",
+      "member": "weights/segformer_imagenet-e12.pt",
+      "source": "checkpoints/supplementary/E06/runs/full-segformer-b0-imagenet1k-ft-s2026/recovery-lineages/g10-fusion-bn-fp32-v1-gpu-t4-118f4dc28d084939a88e3196707e8b8a/manual/generations/generations/32558d1a7ebd42e3935478801c2bd4ad.pt",
+      "bytes": 45046157,
+      "sha256": "0c5a154e860185e13180695ebdb408e080a6c9422bb79ed3eeb3d1fc77688891",
+      "aliases": [
+        "best",
+        "final"
+      ]
+    },
+    {
+      "id": "yolo_scratch-e11",
+      "model": "yolo_scratch",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 Scratch",
+      "epoch": 11,
+      "sequence": 47,
+      "generation": "8f1b0fbc834d4a3abf1a468f31432885",
+      "run_id": "e02-scratch-s2026-01",
+      "member": "weights/yolo_scratch-e11.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-scratch-s2026-01/checkpoints/generations/8f1b0fbc834d4a3abf1a468f31432885.pt",
+      "bytes": 31277206,
+      "sha256": "61fa748b63ac6548c4a16d79f1c12952a017aaedbf9607b97be54bc0adacfabe",
+      "aliases": [
+        "best"
+      ]
+    },
+    {
+      "id": "yolo_scratch-e12",
+      "model": "yolo_scratch",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 Scratch",
+      "epoch": 12,
+      "sequence": 52,
+      "generation": "8bd218969a37431c868d7ab47a4a2888",
+      "run_id": "e02-scratch-s2026-01",
+      "member": "weights/yolo_scratch-e12.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-scratch-s2026-01/checkpoints/generations/8bd218969a37431c868d7ab47a4a2888.pt",
+      "bytes": 31290390,
+      "sha256": "f9ee02e7ec1e22e49b8c0bc1c1f51e7746e38cf99904ec795c9b8f0644fe93a4",
+      "aliases": [
+        "final"
+      ]
+    },
+    {
+      "id": "yolo_coco-e08",
+      "model": "yolo_coco",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 COCO Fine-Tuning",
+      "epoch": 8,
+      "sequence": 36,
+      "generation": "e31613f12b7347eab9fa21acbd8499c9",
+      "run_id": "e02-coco-ft-s2026-01",
+      "member": "weights/yolo_coco-e08.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-coco-ft-s2026-01/checkpoints/generations/e31613f12b7347eab9fa21acbd8499c9.pt",
+      "bytes": 31237526,
+      "sha256": "222e31b22dc28be4a694630b87bc803152920cfb899cd453271fcb3901052dee",
+      "aliases": [
+        "best"
+      ]
+    },
+    {
+      "id": "yolo_coco-e12",
+      "model": "yolo_coco",
+      "architecture": "yolo",
+      "title": "YOLO26n-P2 COCO Fine-Tuning",
+      "epoch": 12,
+      "sequence": 52,
+      "generation": "7eb02fbd0ea8419ab7b9d91e68f477be",
+      "run_id": "e02-coco-ft-s2026-01",
+      "member": "weights/yolo_coco-e12.pt",
+      "source": "checkpoints/supplementary/E02/runs/e02-coco-ft-s2026-01/checkpoints/generations/7eb02fbd0ea8419ab7b9d91e68f477be.pt",
+      "bytes": 31290070,
+      "sha256": "fd5b699906dbc877779d42b2195dd26e1d8dc8eef32df7f0717ab90a01c9d89d",
+      "aliases": [
+        "final"
+      ]
+    }
+  ],
+  "operating_thresholds": {
+    "unet-e12": {
+      "0.01": null,
+      "0.10": 0.95,
+      "0.50": 0.95,
+      "1.00": 0.95
+    },
+    "dnanet-e10": {
+      "0.01": null,
+      "0.10": null,
+      "0.50": 0.999,
+      "1.00": 0.999
+    },
+    "dnanet-e12": {
+      "0.01": null,
+      "0.10": 0.999,
+      "0.50": 0.999,
+      "1.00": 0.999
+    },
+    "segformer_imagenet-e12": {
+      "0.01": null,
+      "0.10": 0.95,
+      "0.50": 0.95,
+      "1.00": 0.95
+    },
+    "yolo_scratch-e11": {
+      "0.01": 0.6,
+      "0.10": 0.35,
+      "0.50": 0.35,
+      "1.00": 0.35
+    },
+    "yolo_scratch-e12": {
+      "0.01": 0.6,
+      "0.10": 0.35,
+      "0.50": 0.35,
+      "1.00": 0.35
+    },
+    "yolo_coco-e08": {
+      "0.01": 0.55,
+      "0.10": 0.25,
+      "0.50": 0.25,
+      "1.00": 0.25
+    },
+    "yolo_coco-e12": {
+      "0.01": 0.5,
+      "0.10": 0.3,
+      "0.50": 0.3,
+      "1.00": 0.3
+    }
+  },
+  "random_seed": 2026,
+  "inference_batch": 1,
+  "preprocessing": "single uint8 IR / 255; bottom/right zero padding to 32; original valid area",
+  "segmentation": "FP32 sigmoid; DNANet fused head; SegFormer native reconstruction and stored BN8",
+  "detector": {
+    "nms": false,
+    "branch": "one2one",
+    "floor": 0.001,
+    "cap": 300,
+    "postprocessing": "canonical P2 geometry and stable rank from notebook 08"
+  },
+  "evaluation": {
+    "primary_tolerance_px": 3,
+    "sensitivity_px": [
+      1,
+      5
+    ],
+    "matching": "eligible <= tolerance; max cardinality, min distance, stable lexicographic tie",
+    "mask_components": "8-connected SAUF, row-major order",
+    "AP": "single-class continuous IoU; 101-point interpolated AP",
+    "threshold_origin": "Frozen IRDST Full Calibration receipts",
+    "fppi_caps": [
+      0.01,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "primary_fppi_cap": 1.0,
+    "pooling": "Aggregate image-level counts and rank detector scores over the pooled sample"
+  },
+  "save_predictions": true,
+  "prediction_shard_size": 128,
+  "forward_passes": 26136,
+  "l4_planning": {
+    "reference_test_frames_per_checkpoint": 8130,
+    "reference_test_wall_s": {
+      "unet-e12": 913.657,
+      "dnanet-e10": 2072.685,
+      "dnanet-e12": 2059.529,
+      "segformer_imagenet-e12": 692.626,
+      "yolo_scratch-e11": 300.187,
+      "yolo_scratch-e12": 300.262,
+      "yolo_coco-e08": 302.995,
+      "yolo_coco-e12": 299.893
+    },
+    "planned_hours_range": [
+      1.25,
+      2.0
+    ],
+    "historical_cu_per_hour": 2.73
+  }
+}

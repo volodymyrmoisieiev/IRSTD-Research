@@ -1,0 +1,15 @@
+{
+  "configuration_sha256": "38d31b8e77ae0b05e711e7e083ec89ea9a5b8b7aeb391e3514f7ff68c74a0125",
+  "frozen_thresholds_sha256": "dbda5ab95e7395174bc7f32c097e92e8de37c1263269c55b766563b0d8495b3d",
+  "holdout_receipts": {
+    "unet-e12": "f3251b852915f24ff6751e7303dffbe61f8a7d8dff67eb47ce58a134e41aa49d",
+    "dnanet-e10": "4f9f91eda35d7da9425e72f6068778d04c269ce074ee53a95886ce8a5e82dd08",
+    "dnanet-e12": "fec520ca7a185664723e0e5307023ac27c3025922e0aef619d6467fb8b8b8aa7",
+    "segformer_imagenet-e12": "04e02bc464b8ebaabe1c114c284f1f4059d6fd03eb204bdb6d0a92ed2cc1eca6",
+    "yolo_scratch-e11": "f6fd4659ddc211dd1ee1531a595a88015830d09767ef07199ad8ad48c8fc1af8",
+    "yolo_scratch-e12": "c65bb5589f8a759bdef6c305d7a5b8367bb4223ace188cad450ccdd8380fbadc",
+    "yolo_coco-e08": "3c4516054b3e5e3e2b0aa63c59af29d60a9f1df34c2f5e1ad6f2feeccf008f64",
+    "yolo_coco-e12": "ee4df56cd4d80466a08dffd0c2a3c63417c580972b103a73eaef76a4586b4f1e"
+  },
+  "release_sha256": "bfc160e3da25a42bbb0cf7b26658ba215771ca5ae18e7f5f9ab058a36c12f44a"
+}

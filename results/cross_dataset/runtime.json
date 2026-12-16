@@ -1,0 +1,23 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "pillow": "11.3.0",
+  "deterministic_algorithms": true,
+  "precision": "FP32",
+  "cpu_threads": 4,
+  "opencv_threads": 1,
+  "gpu": "NVIDIA L4",
+  "cuda": "13.0",
+  "driver": "580.82.07",
+  "cudnn": 92801,
+  "tf32": false,
+  "cublas_workspace_config": ":4096:8",
+  "ultralytics": {
+    "ultralytics": "8.4.214",
+    "ultralytics-thop": "2.2.4",
+    "nvidia-ml-py": "12.575.51",
+    "ultralytics-platform": "0.1.102"
+  }
+}

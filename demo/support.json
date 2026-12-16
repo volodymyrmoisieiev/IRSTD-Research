@@ -1,0 +1,16 @@
+{
+  "notebooks/02_Preprocessing.ipynb": "90e0250d908486a955385b87a64b1515c9177ad9cf4acd4be40d56de5493247f",
+  "notebooks/05_UNet.ipynb": "f6c3ae481b8490b2eefc3d772db68f4084c212b7decef05a6dec9538b748cc5d",
+  "notebooks/06_DNANet.ipynb": "95a33aaab8778f05e1f74fda3b72fb8c657a1f4af043660a79ef8889b8e96c95",
+  "notebooks/07_SegFormer.ipynb": "a694c78e4ea981ff509f0c877e75c8c540e90dfb0b8ca81ea0c2cd9b82a3681c",
+  "notebooks/08_YOLO.ipynb": "6ea63bc8f61483615f3c57db5d84aa36ccbfa4b6774a03f7e8933d001e5c96c4",
+  "notebooks/30_E02_YOLO_Baseline.ipynb": "fcf8cb75a69fc529b04aaf91f2af8cd7ee93ae571b016f8cd5aacd4aa530356d",
+  "notebooks/e01_full_checkpoints.py": "aaf2d10c02b8a38d33bc47a9617e10017896b0029f5d9c5ca034843288d72a3b",
+  "notebooks/e01_full_policy.json": "690c01704ee31d1639be7a2cb0076169e2b02c9f9091f8fac567ba57502a13bf",
+  "notebooks/e01_full_protocol.py": "0285d3610ca9cfa50b9ddab4ef6bc777b92eaacfd39dd8f32dcdb956e7ff2e6e",
+  "notebooks/e01_full_training.py": "ddaaba1c2e0812d8bea338c2ceacfc95bf0058713772ff8207d05573d9a5a05b",
+  "notebooks/model_reporting.py": "327be7f27c0a50f2acfe61e7860516d8af863d34c588344227b9f178d14c53ee",
+  "notebooks/pilot_data.py": "62e640e7a0b0d56b060a0fb764d6aef09023f450841c264b1a06a700ae64b038",
+  "notebooks/segformer_bn.py": "b99127e5ab6238f966facdede08482bb6ae7ca4a87b818e88fc55d2ab8781d9b",
+  "notebooks/training_state.py": "14d9774edb27c91f7dd845010051831368341238dd9ff28c8fc66a6c7c1bbe60"
+}

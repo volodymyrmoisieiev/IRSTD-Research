@@ -1,0 +1,47 @@
+{
+  "configuration_sha256": "f14e353ba8e3a7137fef6992b35f0ed71764fc5a7bafc2d252319de17a2e3e33",
+  "mode": "full",
+  "coverage": {
+    "external_test": {
+      "frames": 3267,
+      "objects": 3852,
+      "pixels": 856036323
+    },
+    "IRSTD-1k": {
+      "frames": 916,
+      "objects": 1341,
+      "pixels": 240123904
+    },
+    "SIRST-V2": {
+      "frames": 1024,
+      "objects": 648,
+      "pixels": 528946147
+    },
+    "NUDT-SIRST": {
+      "frames": 1327,
+      "objects": 1863,
+      "pixels": 86966272
+    }
+  },
+  "forward_passes": 26136,
+  "checkpoints": {
+    "unet-e12": "1b27c469b829b6125f484fca09f9c010b348b54cb2dc6268e8135b6ed4206b13",
+    "dnanet-e10": "0e438ec80a26824de6d10c2f20230b229784790a515358b9846f462e46167ef7",
+    "dnanet-e12": "7f78f690e7e21d771c7f9623f669c2b4002997866d107ceac383e12df186e48f",
+    "segformer_imagenet-e12": "5735becb22f46b3618a87794f0122382d9ca13906924f20777815063c8e865cc",
+    "yolo_scratch-e11": "6c71f6a8a932309480438b2bfd32d4a7b48003b87be8b2f6cc5d1fb94dd05d72",
+    "yolo_scratch-e12": "ce4b2f5a062f8678d133642e2a9f6c065cfd77e4779b13f4d77b7e899f0a1038",
+    "yolo_coco-e08": "b6a4eaaa813e1fb843f45a41d3b961e5af12b6a9a23db5086e95fef8dddfb770",
+    "yolo_coco-e12": "0db737c6b7ff63b0f97f5584832628d2913049426c92ea25977dfa5920ce5639"
+  },
+  "summary_files": {
+    "cross_dataset_metrics.csv": {
+      "bytes": 92325,
+      "sha256": "64c0e5704004b90a830dca1c5843f30755850de8cf848d5dcc5f043490368dde"
+    },
+    "cross_dataset_metrics.json": {
+      "bytes": 219357,
+      "sha256": "c38c0ce3db59cb528716002b66b0d42c9f015809a95eacda27ff89353513fcdc"
+    }
+  }
+}

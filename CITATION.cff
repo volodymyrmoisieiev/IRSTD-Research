@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the specific revision and accepted run identifiers used in your analysis."
+title: "IRSTD Research: Infrared Small Target Detection"
+type: software
+authors:
+  - given-names: "Volodymyr"
+    family-names: "Moisieiev"
+repository-code: "https://github.com/volodymyrmoisieiev/IRSTD-Research"
+version: "1.0.0"

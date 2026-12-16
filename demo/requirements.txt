@@ -1,0 +1,12 @@
+gradio==6.33.0
+ipython==9.19.1
+matplotlib==3.10.0
+numpy==2.4.6
+opencv-python==4.14.0.94
+pandas==2.2.3
+Pillow==11.3.0
+tqdm==4.67.3
+ultralytics==8.4.214
+ultralytics-thop==2.2.4
+ultralytics-platform==0.1.102
+nvidia-ml-py==12.575.51

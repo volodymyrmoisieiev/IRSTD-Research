@@ -1,0 +1,9 @@
+# The original Colab Python, PyTorch, CUDA and cuDNN are checked at resume.
+numpy==2.4.6
+pandas==2.2.3
+Pillow==11.3.0
+matplotlib==3.10.0
+tqdm==4.67.3
+ipython==9.19.1
+# The imported cv2 reported 4.14.0 in the original numerical fingerprint.
+# Use the runtime's existing cv2 build. The resume guard verifies it.

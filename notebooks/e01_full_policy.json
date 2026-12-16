@@ -1,0 +1,33 @@
+{
+  "experiment": "E01",
+  "seed": 2026,
+  "models": {
+    "unet": {"variant": "base_32", "learning_rate": 0.001, "parameters": 7762465},
+    "dnanet": {"variant": "reference_deep_supervision", "learning_rate": 0.001, "parameters": 4696568},
+    "segformer": {"variant": "MiT-B0", "learning_rate": 0.0003, "parameters": 3711265}
+  },
+  "initialization": "from_scratch",
+  "optimizer": {"name": "AdamW", "betas": [0.9, 0.999], "eps": 1e-8, "weight_decay": 0.0001},
+  "loss": {"weighted_bce": 0.5, "dice": 0.5, "pos_weight": 1000, "dice_epsilon": 1e-6,
+           "bce_reduction": "valid_pixels", "dice_reduction": "images",
+           "dnanet_supervision": [0.25, 0.25, 0.25, 0.25]},
+  "preprocessing": {"input": "IR", "channels": 1, "normalization": "I/255", "original_resolution": true,
+                    "pad_multiple": 32, "flip_probability": 0.5},
+  "baseline": {"physical_batch_size": 1, "accumulation_steps": 4, "effective_batch_size": 4,
+               "amp": true, "amp_initial_scale": 128, "validation_batch_size": 1},
+  "selection": {
+    "thresholds": [0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65,
+                   0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 0.96, 0.97, 0.98, 0.99, 0.995, 0.999],
+    "fppi_caps": [0.01, 0.10, 0.50, 1.00],
+    "primary_tolerance_px": 3, "diagnostic_tolerances_px": [1, 5], "fixed_threshold": 0.50
+  },
+  "scheduler": {"mode": "max", "factor": 0.5, "patience": 3, "threshold": 0, "threshold_mode": "abs",
+                "cooldown": 0, "min_lr": 1e-6, "eps": 1e-8},
+  "stopping": {"patience": 10, "minimum_epochs": 12, "no_feasible_review_epoch": 12, "maximum_epochs": 50},
+  "initial_review_epochs": [1, 2, 3],
+  "checkpoint_interval_seconds": 900,
+  "manifest": {"parent_sha256": "39dcc1921e73db383876a579cafbda2656350f01a00a39229a4d29a403bcdcbc",
+               "overlay_sha256": "f0185cb92ccca5e3b8151e7b653d16b5a0f0cea73ec3f1e622508c0090d5ed48"},
+  "role_sizes": {"full_train": 27038, "full_epoch_selection": 3020, "joint_independent_confirmation": 320,
+                 "full_calibration": 716, "full_holdout": 716, "official_test": 8130, "clean_test": 7954}
+}

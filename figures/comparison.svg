@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" font-family="sans-serif" font-size="15" fill="#183449">
+<title>Object F1 from zero to one on each split</title>
+<rect width="900" height="410" fill="#f6f9fb"/>
+<text x="18" y="32" font-weight="bold">Checkpoint</text>
+<text x="240" y="32" font-weight="bold">Official Test</text>
+<text x="460" y="32" font-weight="bold">Clean Test</text>
+<text x="680" y="32" font-weight="bold">External pooled</text>
+<text x="18" y="72">unet-e12</text>
+<rect x="240" y="60" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="60" width="133.526" height="13" fill="#205583"/>
+<text x="385" y="72">0.9676</text>
+<rect x="460" y="60" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="60" width="133.480" height="13" fill="#407ca3"/>
+<text x="605" y="72">0.9672</text>
+<rect x="680" y="60" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="60" width="80.683" height="13" fill="#007970"/>
+<text x="825" y="72">0.5847</text>
+<text x="18" y="117">dnanet-e10</text>
+<rect x="240" y="105" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="105" width="130.549" height="13" fill="#205583"/>
+<text x="385" y="117">0.9460</text>
+<rect x="460" y="105" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="105" width="130.513" height="13" fill="#407ca3"/>
+<text x="605" y="117">0.9457</text>
+<rect x="680" y="105" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="105" width="78.740" height="13" fill="#007970"/>
+<text x="825" y="117">0.5706</text>
+<text x="18" y="162">dnanet-e12</text>
+<rect x="240" y="150" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="150" width="129.870" height="13" fill="#205583"/>
+<text x="385" y="162">0.9411</text>
+<rect x="460" y="150" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="150" width="129.813" height="13" fill="#407ca3"/>
+<text x="605" y="162">0.9407</text>
+<rect x="680" y="150" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="150" width="69.558" height="13" fill="#007970"/>
+<text x="825" y="162">0.5040</text>
+<text x="18" y="207">segformer_imagenet-e12</text>
+<rect x="240" y="195" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="195" width="134.081" height="13" fill="#205583"/>
+<text x="385" y="207">0.9716</text>
+<rect x="460" y="195" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="195" width="134.030" height="13" fill="#407ca3"/>
+<text x="605" y="207">0.9712</text>
+<rect x="680" y="195" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="195" width="87.498" height="13" fill="#007970"/>
+<text x="825" y="207">0.6340</text>
+<text x="18" y="252">yolo_scratch-e11</text>
+<rect x="240" y="240" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="240" width="125.077" height="13" fill="#205583"/>
+<text x="385" y="252">0.9064</text>
+<rect x="460" y="240" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="240" width="125.052" height="13" fill="#407ca3"/>
+<text x="605" y="252">0.9062</text>
+<rect x="680" y="240" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="240" width="29.915" height="13" fill="#007970"/>
+<text x="825" y="252">0.2168</text>
+<text x="18" y="297">yolo_scratch-e12</text>
+<rect x="240" y="285" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="285" width="124.277" height="13" fill="#205583"/>
+<text x="385" y="297">0.9006</text>
+<rect x="460" y="285" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="285" width="124.164" height="13" fill="#407ca3"/>
+<text x="605" y="297">0.8997</text>
+<rect x="680" y="285" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="285" width="35.553" height="13" fill="#007970"/>
+<text x="825" y="297">0.2576</text>
+<text x="18" y="342">yolo_coco-e08</text>
+<rect x="240" y="330" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="330" width="128.455" height="13" fill="#205583"/>
+<text x="385" y="342">0.9308</text>
+<rect x="460" y="330" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="330" width="128.368" height="13" fill="#407ca3"/>
+<text x="605" y="342">0.9302</text>
+<rect x="680" y="330" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="330" width="21.552" height="13" fill="#007970"/>
+<text x="825" y="342">0.1562</text>
+<text x="18" y="387">yolo_coco-e12</text>
+<rect x="240" y="375" width="138" height="13" fill="#dce6ed"/>
+<rect x="240" y="375" width="125.868" height="13" fill="#205583"/>
+<text x="385" y="387">0.9121</text>
+<rect x="460" y="375" width="138" height="13" fill="#dce6ed"/>
+<rect x="460" y="375" width="125.771" height="13" fill="#407ca3"/>
+<text x="605" y="387">0.9114</text>
+<rect x="680" y="375" width="138" height="13" fill="#dce6ed"/>
+<rect x="680" y="375" width="27.265" height="13" fill="#007970"/>
+<text x="825" y="387">0.1976</text>
+</svg>

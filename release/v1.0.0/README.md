@@ -19,7 +19,7 @@ The original training filename is the GitHub asset name. The manifest’s `sourc
 
 ## Installation
 
-Use Python 3.12 at the repository root on a filesystem supporting hard links. Use a short checkout path on Windows. There is no public weight release. For offline installation run `python -B download_weights.py --assets-dir release-assets/v1.0.0` with all eight files present. Check the installation with `python -B download_weights.py --check`. After installing [demo dependencies](../../demo/README.md), run `python -B -m demo.check_weights` to test every model on CPU.
+Use Python 3.12 at the repository root on a filesystem supporting hard links. Use a short checkout path on Windows. Run `python -B download_weights.py` to download and verify all eight checkpoints from [GitHub Release v1.0.0](https://github.com/volodymyrmoisieiev/IRSTD-Research/releases/tag/v1.0.0). For offline installation run `python -B download_weights.py --assets-dir release-assets/v1.0.0` with all eight files present. Check the installation with `python -B download_weights.py --check`. After installing [demo dependencies](../../demo/README.md), run `python -B -m demo.check_weights` to test every model on CPU.
 
 Authorized users of the original private bundle can still use `--archive PATH` or `--from-env` with a direct HTTPS URL in IRSTD_AUTHORIZED_URL. That mode also installs the verified private ZIP. Never upload the ZIP, which contains split data.
 

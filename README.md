@@ -2,18 +2,22 @@
 
 **How well do models trained on IRDST-real transfer to unseen datasets?** SegFormer-B0 led on both IRDST splits and the external pool. U-Net led on IRSTD-1k alone. COCO initialization gave YOLO its best in-domain score, but both scratch checkpoints outscored both COCO checkpoints externally.
 
-This educational coursework project supports academic, non-commercial research and evaluation. This purpose statement leaves upstream licenses unchanged. See [rights and attribution](THIRD_PARTY_NOTICES.md) and [publication status](GITHUB_RELEASE_READINESS.md). Dataset images are excluded.
+This educational coursework project supports academic, non-commercial research and evaluation. This purpose statement leaves upstream licenses unchanged. See [rights and attribution](THIRD_PARTY_NOTICES.md) and [prepublication audit](GITHUB_RELEASE_READINESS.md). Dataset images are excluded.
 
 ## Source and demo
 
 Browse [EDA and preprocessing](notebooks/), [training tools](packaging/), [tests](tests/) and the [demo](demo/README.md). The model notebooks implement [U-Net](notebooks/05_UNet.ipynb), [DNANet](notebooks/06_DNANet.ipynb), [SegFormer-B0](notebooks/07_SegFormer.ipynb) and [YOLO26n-P2](notebooks/08_YOLO.ipynb). See the [MIT license](LICENSE) and [component terms](THIRD_PARTY_NOTICES.md).
 
-Run `python -B verify.py` from the root to check the source and results without weights. **The eight checkpoints are unpublished.** The demo requires separately obtained authorized weights. If you have all eight files, place them under `release-assets/v1.0.0/` using the original names. Use Python 3.12, a short checkout path and a filesystem supporting hard links.
+Run `python -B verify.py` from the root to check the source and results without weights.
+
+All eight checkpoints are available from [GitHub Release v1.0.0](https://github.com/volodymyrmoisieiev/IRSTD-Research/releases/tag/v1.0.0) (378 MB total). Use Python 3.12, a short checkout path and a filesystem supporting hard links. From the repository root, run the following commands to download and install missing checkpoints, then verify the installed files offline.
 
 ```sh
-python -B download_weights.py --assets-dir release-assets/v1.0.0
+python -B download_weights.py
 python -B download_weights.py --check
 ```
+
+The downloader checks each file’s size and SHA-256 against the [release manifest](release/v1.0.0/checkpoints.json) before installation. For offline installation, place all eight files under `release-assets/v1.0.0/` using their original names and run `python -B download_weights.py --assets-dir release-assets/v1.0.0`.
 
 Follow the [demo setup](demo/README.md) for dependencies, then run `python -B -m demo.check_weights` for synthetic CPU inference or `python -B -m demo.app --device cpu` for the interface. The [release inventory](release/v1.0.0/README.md) maps the ten Best and Final selections to files. U-Net and SegFormer each share one file across both selections.
 

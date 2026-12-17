@@ -1,0 +1,77 @@
+{
+  "mode": "source",
+  "fppi_cap": 1.0,
+  "tolerance_px": 3,
+  "thresholds": {
+    "unet-e12": 0.95,
+    "dnanet-e10": 0.999,
+    "dnanet-e12": 0.999,
+    "segformer_imagenet-e12": 0.95,
+    "yolo_scratch-e11": 0.35,
+    "yolo_scratch-e12": 0.35,
+    "yolo_coco-e08": 0.25,
+    "yolo_coco-e12": 0.3
+  },
+  "source_sha256": {
+    "splits": "39dcc1921e73db383876a579cafbda2656350f01a00a39229a4d29a403bcdcbc",
+    "similarity": "3f51a7f7e9b09bc2dbc0cc3f26934c4d77b922ec2fe8329009f52cf5fce4a917",
+    "roles": "f0185cb92ccca5e3b8151e7b653d16b5a0f0cea73ec3f1e622508c0090d5ed48",
+    "rules": "5fa130ce1f08fde45db8c62bdb32710d431a474cfbb3e0d36e4f0a07a71902b9",
+    "baseline": "9a838440cc6983efa7e26e8c88b5bfeb5227b4f4e6be764b3deef4eaf7c45fe6",
+    "thresholds": "1f3f54cd500cebf343fecfc69a2d4b7cac2808409c6bc3992d9b8d7d0163f683",
+    "unet-e12/COMPLETE.json": "e4b6a07a9d1b3e0080d989f166a81d22a73a91679ed43ef10c63f08b59241c77",
+    "unet-e12/per_image.jsonl.gz": "532458072d7516d60f3e74b1b26007bae777d3f2e329444c83bf04cc321bdd9e",
+    "dnanet-e10/COMPLETE.json": "91b4648bbddf104cd952328311940fde154fe3559fe78ad25d94508b23356e37",
+    "dnanet-e10/per_image.jsonl.gz": "b236d25779e54587353682b7cd2815c7684a485dc8cc9bf6cc7d572819d37b61",
+    "dnanet-e12/COMPLETE.json": "9cbc197db67322cc4db3cb896a650c348b4b4057712dedf688e24448cd336a8b",
+    "dnanet-e12/per_image.jsonl.gz": "5b75a2e0fcd9712545e6c8db78c507748166564f2fb263acc61621de576b892f",
+    "segformer_imagenet-e12/COMPLETE.json": "c8c4e5575e3bedd39b477872eeefa742ceeb4393c6c7ecdeb1d60479be4fd967",
+    "segformer_imagenet-e12/per_image.jsonl.gz": "b44ceabf84b8419761f589703acf1c734d21c05b6089e22dcd6998ea9c0c625a",
+    "yolo_scratch-e11/COMPLETE.json": "d2cfef5adcac6f9984debf835e7700fd933580117eeb82e557df5364fb8383af",
+    "yolo_scratch-e11/per_image.jsonl.gz": "1c0fe94a1896e1c904ff6b25dcdd93cc6e6d258cc5eb35a3848544078bc0fa5a",
+    "yolo_scratch-e12/COMPLETE.json": "4a308779fe0bca739a20a26464eedaac161986e24525124977575feae635138e",
+    "yolo_scratch-e12/per_image.jsonl.gz": "12d27ea286d99daaa6895c29afd9119c98c04dd0139a9ff5e19d381119e77cf0",
+    "yolo_coco-e08/COMPLETE.json": "aa8c523707ba908c8b1cab1ea142e04095ef7f57b5896a6f25a426ad98284215",
+    "yolo_coco-e08/per_image.jsonl.gz": "7528a32bef85ac9bc6d691f168bf90c9a39590c2c7f46de1669df140a3953ff6",
+    "yolo_coco-e12/COMPLETE.json": "ba12fe8a84b6ab9930654250e0709cf67b532c3549e1e3fafd8d708f81704f50",
+    "yolo_coco-e12/per_image.jsonl.gz": "e6556a8106aa6e690f942efcd4bf216e490b314a7adca9c07d2e0bf484e17980"
+  },
+  "script_sha256": "6851f74323cdfbf9f69405b4508f3db44d334fa23442f0c1b251d3551fabaec8",
+  "bundle_sha256": "945545ed51705272981505c33bc448082fa1563e5bf481d9fd92602451a9edca",
+  "local_sha256": {
+    "pairs.csv": "72cb57a7f2c56d505392eac003d35ef8722a74e6d9fc1c6ad4ef2e322e206be7",
+    "excluded_test_ids.txt": "588e107b134c4ba1c574dc1497d373307cc0cbc7309f595189f7e34b1a9a18ad"
+  },
+  "result_sha256": {
+    "excluded_frames_metrics.csv": "67b11beca14bfe965926492b9e8ed55bfd59edf89a821c99a3971489ea3ad741",
+    "f1_deltas.png": "ec03021877413cc61ef28910691542b4f84325a1c165a1e7aabfcac7910d39f3",
+    "f1_deltas.svg": "767066d14628372b138a642eafe76f79a92e29c0ab15d1e64525702d14c2420d",
+    "metric_deltas.csv": "a5852cce90c4931d204ed5728f2d6438e53176085199f8e8e99e89f2886574fd",
+    "ranking.csv": "4767f52518cf08856d9735b5a202eca60b88c6cf525c843a64441df9cf56d360",
+    "README.md": "37e5e0e4379f26c0cef4a8df78fd1b94b4dbfb2964d692eefbc3e632b231917b",
+    "scene_mapping_audit.md": "9b86ae8f165cc699c3e625fa2d5e1ff17364435c0ba5da6531b75988d7918a26",
+    "sensitivity_metrics.json": "9104f8cb48218d3b67a5401ace36445873eda8764ca1c3318cd3a14cb7afc291",
+    "subset_metrics.csv": "334ba535c2230ddd05bbc597e30e81cddd99aec0f356f7261095f8c7cf067cf8",
+    "subset_statistics.csv": "8bbf66c615a151a286a9fea5b244f72385ba5acc67f277dba408e9b794c02d04",
+    "subset_structure.png": "db8d2c944ad6c42163baa4c5f1428751d4579a5696602c0f36958a7d3ee94746",
+    "subset_structure.svg": "9a7ecc8bd479f1241d04b18deb553613fc2a661a7a7fe8c0274fb6ba4d92cfaa"
+  },
+  "verified": {
+    "source_selection_and_receipts": true,
+    "strict_floors": [
+      0.99,
+      0.995
+    ],
+    "unique_excluded": 28,
+    "excluded_targets": 28,
+    "baseline_rows": 16,
+    "baseline_atol": 1e-10,
+    "audit_counts_match": true,
+    "ranking_stable": true,
+    "max_abs_f1_pp": {
+      "Official Test − 28": 0.013747731077862202,
+      "Clean Test − 28": 0.01391003594778395
+    },
+    "subset_sizes_match": true
+  }
+}

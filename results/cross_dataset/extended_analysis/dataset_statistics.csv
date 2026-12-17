@@ -1,0 +1,4 @@
+﻿dataset,frames,empty_frames,positive_frames,targets,empty_fraction
+IRSTD-1k,916,0,916,1341,0.0
+SIRST-V2,1024,510,514,648,0.498046875
+NUDT-SIRST,1327,0,1327,1863,0.0

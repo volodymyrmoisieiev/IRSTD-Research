@@ -1,0 +1,33 @@
+subset,rank,checkpoint,object_f1
+Official Test,1,segformer_imagenet-e12,0.9716024340770791
+Official Test,2,unet-e12,0.9675822232700696
+Official Test,3,dnanet-e10,0.9460063521938595
+Official Test,4,dnanet-e12,0.9410847132229422
+Official Test,5,yolo_coco-e08,0.9308343409915357
+Official Test,6,yolo_coco-e12,0.9120858551194859
+Official Test,7,yolo_scratch-e11,0.9063519959829275
+Official Test,8,yolo_scratch-e12,0.9005611955356579
+Official Test − 28,1,segformer_imagenet-e12,0.9717399113878578
+Official Test − 28,2,unet-e12,0.9675893068370003
+Official Test − 28,3,dnanet-e10,0.9460512336205879
+Official Test − 28,4,dnanet-e12,0.9410560539466555
+Official Test − 28,5,yolo_coco-e08,0.9308252427184466
+Official Test − 28,6,yolo_coco-e12,0.9120961682945155
+Official Test − 28,7,yolo_scratch-e11,0.9063425080304843
+Official Test − 28,8,yolo_scratch-e12,0.9006010756089845
+Clean Test,1,segformer_imagenet-e12,0.9712335446123842
+Clean Test,2,unet-e12,0.9672447013487476
+Clean Test,3,dnanet-e10,0.9457494743166116
+Clean Test,4,dnanet-e12,0.9406717332679578
+Clean Test,5,yolo_coco-e08,0.9302038295243977
+Clean Test,6,yolo_coco-e12,0.911385949254112
+Clean Test,7,yolo_scratch-e11,0.9061737902708253
+Clean Test,8,yolo_scratch-e12,0.8997422680412371
+Clean Test − 28,1,segformer_imagenet-e12,0.971372644971862
+Clean Test − 28,2,unet-e12,0.9672507552870091
+Clean Test − 28,3,dnanet-e10,0.9457943925233645
+Clean Test − 28,4,dnanet-e12,0.9406409546656824
+Clean Test − 28,5,yolo_coco-e08,0.9301921884686919
+Clean Test − 28,6,yolo_coco-e12,0.9113940246945174
+Clean Test − 28,7,yolo_scratch-e11,0.9061634572035808
+Clean Test − 28,8,yolo_scratch-e12,0.8997801629380576

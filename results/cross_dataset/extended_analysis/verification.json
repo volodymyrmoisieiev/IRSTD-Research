@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "protocol": {
+    "schema": 1,
+    "checkpoints": [
+      "unet-e12",
+      "dnanet-e10",
+      "dnanet-e12",
+      "segformer_imagenet-e12",
+      "yolo_scratch-e11",
+      "yolo_scratch-e12",
+      "yolo_coco-e08",
+      "yolo_coco-e12"
+    ],
+    "thresholds": {
+      "unet-e12": 0.95,
+      "dnanet-e10": 0.999,
+      "dnanet-e12": 0.999,
+      "segformer_imagenet-e12": 0.95,
+      "yolo_scratch-e11": 0.35,
+      "yolo_scratch-e12": 0.35,
+      "yolo_coco-e08": 0.25,
+      "yolo_coco-e12": 0.3
+    },
+    "tolerance_px": 3,
+    "fppi_cap": 1.0,
+    "config_sha256": "f14e353ba8e3a7137fef6992b35f0ed71764fc5a7bafc2d252319de17a2e3e33"
+  },
+  "input_sha256": {
+    "37_Cross_Dataset_Evaluation_Frozen.json": "f14e353ba8e3a7137fef6992b35f0ed71764fc5a7bafc2d252319de17a2e3e33",
+    "frozen_operating_points.json": "1f3f54cd500cebf343fecfc69a2d4b7cac2808409c6bc3992d9b8d7d0163f683",
+    "cross_dataset_metrics.csv": "64c0e5704004b90a830dca1c5843f30755850de8cf848d5dcc5f043490368dde",
+    "manifest.csv": "05f06fa6a7c7668b2a7d822cbbe19a7e8176d2eb600e9e179c25f9e4f1501da0",
+    "unet-e12/per_image.jsonl.gz": "4ade3a0cf743a5ced0f9d5187017c6bb460c4c5b8b9784753c165774f0473642",
+    "dnanet-e10/per_image.jsonl.gz": "136eb1048d77a7371442cd1b359bd2be59954ff9dd8ef0779a17810e3eb5282b",
+    "dnanet-e12/per_image.jsonl.gz": "a6b49637f9827db6fea536d27f0cd4ba08e0648d292fbbe04001f5fef074991f",
+    "segformer_imagenet-e12/per_image.jsonl.gz": "bf42104554d57012fd06f6ada8a7904eca7edd76fb66b15a2078dda5df60e274",
+    "yolo_scratch-e11/per_image.jsonl.gz": "1bfadc5334c0381fc6a9b38f63824f6fa6f29e9513b208b395825b1856dcaa30",
+    "yolo_scratch-e12/per_image.jsonl.gz": "7846b920eeafa62a3187a3eda7d7425e72eef58d117fd5e1290803cfdb7a9955",
+    "yolo_coco-e08/per_image.jsonl.gz": "ac4a16271496216a7dac38aa0a2661695549b2c291287aee56e23b25da3f51ae",
+    "yolo_coco-e12/per_image.jsonl.gz": "bceacb555d9571ed4b2416fdb9f31d9d1256fb25cf34f4314c1d0fa8f36b3c85"
+  },
+  "origin": "Frozen IRDST Full Calibration receipts",
+  "manifest_ids_checked": true,
+  "rows_per_checkpoint": 3267,
+  "matched_reference_rows": 24,
+  "checked_fields": [
+    "images",
+    "threshold",
+    "tp",
+    "fp",
+    "fn",
+    "object_f1",
+    "pd",
+    "fppi"
+  ],
+  "absolute_tolerance": 1e-12,
+  "coverage": [
+    {
+      "dataset": "IRSTD-1k",
+      "frames": 916,
+      "empty_frames": 0,
+      "positive_frames": 916,
+      "targets": 1341,
+      "empty_fraction": 0.0
+    },
+    {
+      "dataset": "SIRST-V2",
+      "frames": 1024,
+      "empty_frames": 510,
+      "positive_frames": 514,
+      "targets": 648,
+      "empty_fraction": 0.498046875
+    },
+    {
+      "dataset": "NUDT-SIRST",
+      "frames": 1327,
+      "empty_frames": 0,
+      "positive_frames": 1327,
+      "targets": 1863,
+      "empty_fraction": 0.0
+    }
+  ],
+  "package_sha256": "1c012f448065f192156f7b1906c8a8e3063058728cc92b4b4e68dac4666f893e"
+}

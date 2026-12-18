@@ -1,0 +1,186 @@
+{
+  "status": "passed",
+  "analysis_sha256": "a94bffc3c963b3527e0e917265fd26bde9cd84f5fd80ccd8297aec9ce0f0b765",
+  "tolerance_px": 3,
+  "threshold_grids": {
+    "unet-e12": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      0.96,
+      0.97,
+      0.98,
+      0.99,
+      0.995,
+      0.999
+    ],
+    "dnanet-e10": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      0.96,
+      0.97,
+      0.98,
+      0.99,
+      0.995,
+      0.999
+    ],
+    "dnanet-e12": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      0.96,
+      0.97,
+      0.98,
+      0.99,
+      0.995,
+      0.999
+    ],
+    "segformer_imagenet-e12": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      0.96,
+      0.97,
+      0.98,
+      0.99,
+      0.995,
+      0.999
+    ]
+  },
+  "phase1_yolo_threshold_range": [
+    0.001,
+    0.999
+  ],
+  "shards": {
+    "available": 360,
+    "processed": 360,
+    "pending": 0,
+    "pending_above_connector_limit": null,
+    "processed_archive_bytes": 55023860144
+  },
+  "points": {
+    "replayed_fp32": 600,
+    "phase1_segmentation_markers": 0,
+    "phase1_yolo": 720,
+    "frozen_matched": 24
+  },
+  "pilot": {
+    "verified": true,
+    "shards": 8,
+    "frames": 716,
+    "identical_repeat_controls": 2
+  },
+  "validated_frame_checkpoint_pairs": 45588,
+  "source_index_digests": {
+    "RAW_PROBABILITY_SHARDS.csv": "84a327f778c48b60720982d54f4b9c5f16d1e643d6040e418aa2a80936349db3",
+    "DRIVE_METADATA.json": "0f3402c08147d304bef94281477d7aac4bd988731c8d97fd91a6aef555760aab",
+    "pd_fppi_segmentation_test_points.csv": "0a7333c09d78df3386db01747c5b99f8aa992595b84d45330260e6fcd0122ace",
+    "pd_fppi_yolo_test.csv": "cd5da74369d5a58f18f07fa8bbc24cce048e560321971f63b9ff6a090f61d104"
+  },
+  "files_sha256": {
+    "operating_points_verification.csv": "9e2a728928fa35a534d56e763008f61792c19c5fcb423a179f762f5670fa7fd6",
+    "pd_fppi_all_models_test.csv": "b18460c92e26d7a82bc419d07541a8e0f8df792425385153e9dfef548c23b1c2",
+    "pd_fppi_all_models_test.png": "c3ced9ba9d224b000f8bf576fb9c038b6a1e43221b792a7370619ac476d0ccbb",
+    "pd_fppi_all_models_test.svg": "86576de215a02ff7a9422a9dd7d8d376040a1e030e636921c86ce49d64a0f241",
+    "pd_fppi_segmentation_test.csv": "f4a4bbf9b52853da76fe02752ab733c8564928a6f833431aaf1f2d73f6992baa",
+    "pd_fppi_segmentation_test.png": "4373f0703662d356e9d8cd15a0130b05948518926dfd0d0e14c3379834893277",
+    "pd_fppi_segmentation_test.svg": "7d9cd73c276870cf256e265d722ea3aa677bc5e251cd4af4303853f82845e338",
+    "README.md": "b034139cc23530d2ba9969e1f4dd91771d63d0d723c2b9a20acaae6b0fc7a664",
+    "segmentation_pd_fppi_metrics.json": "8f1771e37204a48c2e37b178f1c398385aa91af44068d00e3e47c6464ad5e985"
+  },
+  "plots": {
+    "pd_fppi_segmentation_test": {
+      "png_pixels": [
+        3300,
+        2820
+      ],
+      "dpi": 300,
+      "svg_text_labels": 70
+    },
+    "pd_fppi_all_models_test": {
+      "png_pixels": [
+        3300,
+        2820
+      ],
+      "dpi": 300,
+      "svg_text_labels": 80
+    }
+  },
+  "table_rows": {
+    "pd_fppi_segmentation_test": 600,
+    "pd_fppi_all_models_test": 1320,
+    "operating_points_verification": 24
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.4.6",
+    "opencv": "4.14.0",
+    "matplotlib": "3.10.0",
+    "pillow": "11.3.0"
+  }
+}

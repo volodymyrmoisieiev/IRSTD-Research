@@ -1,0 +1,16 @@
+# CPython 3.12.16, Windows 10 x64. Install in a fresh analysis environment.
+numpy==2.4.6
+opencv-python-headless==4.14.0.94
+Pillow==11.3.0
+matplotlib==3.10.0
+psutil==7.2.2
+
+# Matplotlib runtime dependencies and the dateutil timezone database.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6

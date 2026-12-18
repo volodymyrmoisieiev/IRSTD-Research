@@ -11,8 +11,8 @@ python --version
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-revision04.txt
 .\.venv\Scripts\python.exe -m pip check
-.\.venv\Scripts\python.exe -X utf8 -B .\extended_detection_analysis.py --help
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --help
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/extended_detection_analysis.py --help
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --help
 ```
 
 За наявності локального каталогу з відповідними wheels до `pip install` можна додати `--no-index --find-links <каталог-wheels>`. Для побайтового порівняння графіків використовуйте зафіксовані версії та чисту конфігурацію Matplotlib із комплектними шрифтами. Системні шрифти, бібліотеки рендерингу і налаштування Matplotlib можуть змінити байти. SVG зберігає текст і використовує шрифти програми перегляду.
@@ -82,22 +82,22 @@ test,DEMO-FRAME,data/synthetic/example-image.tif,data/synthetic/example-mask.tif
 Етап 1, з приватними входами. `--compare-to` перевіряє байтову тотожність CSV, JSON метрик і рисунків до встановлення експортів у `--out`. Застосовуйте окремі каталоги для перевірочного запуску. `--internal-run` та `--external-run` задають каталоги тих самих прийнятих запусків, `--project` задає корінь приватного проєкту.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -B .\extended_detection_analysis.py --workers 4 --compare-to results/extended_detection_analysis --out results/revision04-check --private-out outputs/revision04-check
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/extended_detection_analysis.py --workers 4 --compare-to results/extended_detection_analysis --out results/revision04-check --private-out outputs/revision04-check
 ```
 
 Етап 2, планування й локальний запуск. Спочатку перевірте план, збережіть прийнятий інвентар і розміщуйте NPZ у staging за полем `key`. Копіюйте в тимчасове ім’я і перейменовуйте під остаточне після завершення запису. Звичайний запуск обробляє доступні очікувані шарди, `--watch` чекає наступні, а `--max-shards` обмежує кількість нових шардів у виклику. Повторіть команду запуску для Resume. Валідні збережені записи пропускаються, невалідний запис зупиняє обробку з діагностикою. `--keep-downloads` зберігає staged NPZ, інакше програма після успішної обробки залишає тільки два контрольні NPZ. Під час першого запуску пілотні шарди є передумовою обробки решти.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --plan
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --workers 2 --max-shards 8 --keep-downloads
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --workers 2 --watch --keep-downloads
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --plan
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --workers 2 --max-shards 8 --keep-downloads
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --workers 2 --watch --keep-downloads
 ```
 
-Етап 2, експорт із записів або перевірка. `--report-available` записує поточний експорт і snapshot, включаючи часткові результати за неповного покриття. `--verify-only` відтворює експорт у тимчасовому каталозі, звіряє його SHA-256, snapshot і збережений звіт та зберігає чинний експорт. Для спеціальної перевірки двох пілотних NPZ додайте `--repeat-controls` до `--verify-only` за наявності відповідних staged файлів.
+Етап 2, експорт із записів або перевірка. Працюйте в окремій копії з приватними входами. Збережіть первинний snapshot окремо. Після оновлення команд у README змінився його SHA-256 у verification.json. Історичний snapshot належить версії 8120d09. Для поточної версії спершу створіть узгоджений snapshot через `--report-available` на повному комплекті з 360 записів, потім виконайте `--verify-only`. `--report-available` записує поточний експорт і snapshot, включаючи часткові результати за неповного покриття. `--verify-only` відтворює експорт у тимчасовому каталозі, звіряє його SHA-256, snapshot і збережений звіт та зберігає чинний експорт. Для спеціальної перевірки двох пілотних NPZ додайте `--repeat-controls` до `--verify-only` за наявності відповідних staged файлів.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --report-available
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --verify-only
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --report-available
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --verify-only
 ```
 
 Для майбутнього Resume, коли запис шардів зупинено, збережіть повний перелік імен і **файлових** SHA-256 перед запуском в окремому приватному файлі. Після Resume повторно обчисліть SHA-256 для кожного старого імені та порівняйте з початковим переліком. Для діагностики інцидентів використовуйте `processing.log`; поле `last_recorded_failure_is_archive_integrity_error` стосується останнього збереженого запису помилки. Журнал і часові мітки історичного Resume узгоджуються з повторним використанням 348 записів, але повного набору їхніх файлових SHA-256 до Resume серед доступних матеріалів немає. Digest фінальних payload підтверджують поточний стан 360 записів.

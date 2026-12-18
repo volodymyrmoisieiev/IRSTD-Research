@@ -4,12 +4,12 @@
 
 ## Відтворення
 
-З кореня робочої копії у Python 3.12 з Matplotlib 3.10.0 виконайте
+З кореня репозиторію у Python 3.12 з Matplotlib 3.10.0 виберіть одну команду. Перша потребує приватних джерел, друга показує довідку, третя використовує авторизований пакет.
 
 ~~~powershell
-python test_sensitivity_analysis.py
-python test_sensitivity_analysis.py --help
-python test_sensitivity_analysis.py --bundle outputs/test_sensitivity_analysis/replay.zip --out outputs/replay/public --local outputs/replay/private
+python scripts/analysis/test_sensitivity_analysis.py
+python scripts/analysis/test_sensitivity_analysis.py --help
+python scripts/analysis/test_sensitivity_analysis.py --bundle outputs/test_sensitivity_analysis/replay.zip --out outputs/replay/public --local outputs/replay/private
 ~~~
 
 Для першого запуску потрібні локальні джерела. Самі публічні таблиці не містять покадрових лічильників. За замовчуванням скрипт шукає єдиний каталог запуску в outputs/final_test з full_test_metrics.csv. Для явного вибору використовуйте --final-dir. Відносні аргументи рахуються від робочого каталогу.

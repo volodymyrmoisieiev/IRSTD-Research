@@ -1,6 +1,6 @@
 # Release verification · 16 December 2026
 
-See [component licenses](THIRD_PARTY_NOTICES.md) and the [release inventory](release/v1.0.0/README.md). The checks below describe the prepublication audit.
+See [component licenses](../THIRD_PARTY_NOTICES.md) and the [release inventory](../release/v1.0.0/README.md). The checks below describe the prepublication audit.
 
 ## Verification
 
@@ -14,7 +14,7 @@ See [component licenses](THIRD_PARTY_NOTICES.md) and the [release inventory](rel
 | Frozen demo | Registry configuration and threshold fingerprints passed. Eight checkpoints, ten aliases. Notebook 27 file and evaluator hashes matched. All 14 support inputs verified against the original ZIP, including the pinned font change below. |
 | Installer | Local ZIP (381,482,116 bytes) and all eight source files matched frozen digests, ZIP members and external roster. The loose-file installer verified all eight staged and installed files. Simulated GitHub responses exercised all URLs, reuse and corruption rejection. Redirect policy and size limits passed. Conflicting bytes and traversal/absolute destinations rejected. No deserialization. Live GitHub delivery remains untested. |
 | Privacy (prior audit) | Reviewed four aggregate/UI PNGs and metadata. Scanned readable files for personal paths, private links, Drive IDs and common secret patterns. Removed saved approvals and identifiers. Artificial drive-path rejection fixture retained. Pattern scans cannot certify absence of secrets. |
-| Notices | Git blob hashes verified for the three upstream license texts. See [review](THIRD_PARTY_NOTICES.md). |
+| Notices | Git blob hashes verified for the three upstream license texts. See [review](../THIRD_PARTY_NOTICES.md). |
 
 Run `python -B verify.py` from the export. Run `python -B download_weights.py --check` after installation. All eight checkpoints passed `python -B -m demo.check_weights` using CPU inference on a synthetic 97 × 129 grayscale image with all ten aliases checked. The demo pins 14 portable support files when the original ZIP is absent. Static checkpoint string inspection found Colab benchmark paths and build metadata, retained to preserve original bytes. No training, GPU inference, remote writes, UI smoke or full test discovery were performed. The synthetic tests exercise a limited subset. No claim of numerical replay or complete archival coverage.
 

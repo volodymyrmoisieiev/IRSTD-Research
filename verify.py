@@ -4,7 +4,7 @@ import csv
 import hashlib
 import json
 from pathlib import Path
-from comparison import comparison
+from scripts.analysis.comparison import comparison
 from demo.registry import ModelRegistry, PROJECT, verify_release_support
 from download_weights import read_manifest, verify as verify_file
 
@@ -45,7 +45,7 @@ def verify():
     for line in (PROJECT / "repro/SHA256SUMS").read_text().splitlines():
         digest, name = line.split("  ", 1)
         check(hashlib.sha256((PROJECT / name).read_bytes()).hexdigest() == digest, name)
-    for folder in ["tests", "notebooks", "demo", "packaging", "."]:
+    for folder in ["tests", "notebooks", "demo", "packaging", "scripts/analysis", "."]:
         for path in (PROJECT / folder).glob("*.py"):
             compile(path.read_bytes(), str(path), "exec")
     for path in (PROJECT / "notebooks").glob("*.ipynb"):

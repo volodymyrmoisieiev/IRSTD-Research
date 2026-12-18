@@ -963,7 +963,7 @@ def write_private(path, rows):
 
 def cli():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--project", type=Path, default=Path(__file__).resolve().parent,
+    parser.add_argument("--project", type=Path, default=Path(__file__).resolve().parents[2],
                         help="Research project with local data, notebooks, and accepted artifacts.")
     parser.add_argument("--internal-run", type=Path, default=Path("outputs/final_test") / INTERNAL_RUN)
     parser.add_argument("--external-run", type=Path,

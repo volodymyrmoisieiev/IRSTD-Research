@@ -1,0 +1,40 @@
+﻿category,run,epochs,train_s,eval_s,gpu,status
+diagnostic,local-dnanet-extended-pw1-s2026,100,772.6089687999993,348.868869299964,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-extended-pw100-s2026,100,766.5760363999943,350.0790460999706,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-extended-pw1000-s2026,100,727.4090608999686,336.7997462999774,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-extended-pw10000-s2026,100,742.5354444000332,337.79704050000146,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-extended-pw1000-s2027,100,743.3079152999999,337.24577229996794,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-extended-pw10000-s2027,100,764.0687317999982,349.1320393999704,RTX 3050 Laptop,derived
+diagnostic,overfit-segformer-b0-pw1-s2026,100,105.86852690003434,50.41405100005795,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,overfit-segformer-b0-pw1000-s2026,100,107.36608370000613,51.01635619998706,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,overfit-unet-pw1-s2026,100,162.61850300001242,83.97666739998385,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,overfit-unet-pw1000-s2026,100,164.43708520000655,84.58505189999414,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,overfit-yolo26n-p2-y02-bias0375-s2026,100,186.17153729998245,87.27534230003221,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,overfit-yolo26n-y01-s2026,50,95.09510209997825,43.45777840001392,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,overfit-yolo26n-p2-y02-s2026,50,90.7327253999756,40.08929839999473,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,local-dnanet-loss-control-pw1-s2026,11,81.7007633999965,40.61337309999362,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-loss-weighted-pw1000-s2026,11,75.69095969999762,40.51248799999303,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-loss-control-pw1-s2027,11,82.16639869999926,40.758333699996,RTX 3050 Laptop,derived
+diagnostic,local-dnanet-loss-weighted-pw1000-s2027,11,75.91817090001132,40.85972810000385,RTX 3050 Laptop,derived
+diagnostic,colab-dnanet-overfit-01,11,51.871187900999985,26.428231955999763,Tesla T4,derived
+pilot,pilot-dnanet-pw1-s2026,8,1734.3149065889995,286.38465627999994,Tesla T4,derived
+pilot,pilot-dnanet-pw1000-s2026,8,1710.0342885260002,284.4004250749995,Tesla T4,derived
+pilot,pilot-segformer-b0-pw1000-lr1e4-s2026,8,623.7432663999994,146.5909531000002,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+pilot,pilot-segformer-b0-pw1000-s2026,8,338.4088960999966,101.97547630000008,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+pilot,pilot-segformer-b0-pw1-s2026,4,166.25945719999982,43.6420777999997,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+pilot,pilot-unet-pw1-s2026,4,280.16020039999967,52.59576819999984,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+pilot,pilot-unet-pw1000-s2026,4,284.3846929999995,54.37134309999965,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-unet-01-continuous,2,1.5823841000001266,0.5180702999996356,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-unet-01-resume,2,2.5189430000000357,0.576185699999769,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,colab-dnanet-smoke-02,1,2.9920350680001775,0.844029947999843,Tesla T4,derived
+diagnostic,smoke-20261126-s2026-dnanet-01,1,12.180538699999488,1.08471180000015,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-dnanet-01-largest,1,27.81286420000015,1.662470499999472,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-dnanet-colab-t4-01,1,2.900756875999832,0.857214636000208,Tesla T4,derived
+diagnostic,smoke-20261126-s2026-segformer-b0-01,1,8.062937200000306,0.16084979999959614,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-segformer-b0-01-largest,1,15.764044699999431,0.21083160000034695,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-unet-01,1,1.1452563000002556,0.333161000000473,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-unet-01-largest,1,1.7135372000002462,0.4154780999997456,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-y01-01,1,8.397248199999922,0.1860212000001411,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-y01-01-largest,1,20.489538599999833,0.3268255000002682,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-y02-01,1,16.765065399999912,0.34495109999988927,NVIDIA GeForce RTX 3050 Laptop GPU,derived
+diagnostic,smoke-20261126-s2026-y02-01-largest,1,29.99223819999952,0.36026959999981045,NVIDIA GeForce RTX 3050 Laptop GPU,derived

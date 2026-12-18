@@ -25,7 +25,7 @@ Paths for notebooks and their helpers are relative to notebooks/. Cell numbers b
 | training_state.py | Project run policy, state handling and profiling. Model identifiers in configuration checks do not include those implementations. |
 | tests/test_preprocessing.py | Original synthetic alignment tests. |
 | tests/test_model_reporting.py | Project tests scoped to 05 and 06 plus the extracted box functions. No tests against 07 or the full 08 notebook. |
-| comparison.py and verify.py | Publication tools for CSV aggregation, integrity and static checks. |
+| scripts/analysis/comparison.py and verify.py | Publication tools for CSV aggregation, integrity and static checks. |
 | results/, figures/, EXPERIMENT_PROTOCOL.md | Project-generated aggregate tables, plots and historical methods. References to absent local files are labeled. No sample frames or third-party paper figures. |
 
 **DNANet notice.** The [pinned implementation](https://github.com/YeRen123455/Infrared-Small-Target-Detection/blob/21584be00d19bc3080c78deee0953af250bed99b/model/model_DNANet.py) is covered by the repository’s [MIT text at that revision](https://github.com/YeRen123455/Infrared-Small-Target-Detection/blob/21584be00d19bc3080c78deee0953af250bed99b/LICENSE). Its named copyright holder is Jiwoon Ahn (2018). Preserve the [complete upstream notice](notices/DNANet.txt) alongside the project license.

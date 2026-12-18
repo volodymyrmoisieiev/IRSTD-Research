@@ -1,0 +1,144 @@
+{
+  "schema": "irstd.computational_efficiency.v1",
+  "source_commit": "8120d0973ff61a0a29ba2c63773afddee174b8af",
+  "input_files_sha256": {
+    "results/final_test/runtime_metrics.csv": "3f427cb3be09ac8900fc41e7c468189b4987114fe7d5f346c00b44e2753c3318",
+    "results/final_test/full_test_metrics.csv": "9a838440cc6983efa7e26e8c88b5bfeb5227b4f4e6be764b3deef4eaf7c45fe6",
+    "results/final_test/runtime_metrics.json": "915c86505ba619b8d62f802fbb86c42af4b6ca4d08e5f95354adda53534c9e57",
+    "results/final_test/full_test_metrics.json": "74f20b099d779e3c851477140a600468ce1239103e6bcde0992f0a26fb8ca71d",
+    "results/final_test/frozen_configuration.json": "abf10b69078fbed1ceb32682730d5b4a4dd3f4c011be750bd8f365c5fffb8cee",
+    "results/final_test/dataset_manifest.json": "815889171883d796501fe6555273e9b3c80ae638a44135e185b1e5f752e25a9d",
+    "results/final_test/frozen_operating_points.json": "1f3f54cd500cebf343fecfc69a2d4b7cac2808409c6bc3992d9b8d7d0163f683",
+    "results/final_test/checkpoint_provenance.json": "99a4035aae2b8f99df4afd4f908f634d7c2e1d8b1150d4471b085d9a188797cc",
+    "results/final_test/completed_runs.json": "8ad3a700f2ec02eea204f5edad4b61e161cf7fa0832c5322669c2ab457351e51",
+    "results/final_test/test_release_request.json": "03055864c9ac4b9f7d6cb29c8851a66514c48132ad8d465db726edc92ccfdde2",
+    "results/final_test/development_decision.json": "a8b3e5239dfcce28579c77583d8c72d05de7a2ced9a1c7cfc16db4edd0e560a0",
+    "release/v1.0.0/checkpoints.json": "0277a45def62ad3c0e80bebe91caf12a89dd255a57b5be973287f6b974080ce5",
+    "repro/provenance.json": "200963e330198d8001482da7ae283d112f1cb3d71d6873bbc8fde318afcecc8c"
+  },
+  "official_configuration_sha256": "38d31b8e77ae0b05e711e7e083ec89ea9a5b8b7aeb391e3514f7ff68c74a0125",
+  "official_test": {
+    "dataset": "IRDST-real",
+    "runtime_stage": "test",
+    "quality_split": "official_test",
+    "frames_per_checkpoint": 8130,
+    "objects_per_checkpoint": 8341,
+    "checkpoints": 8,
+    "measurement_sessions": 1,
+    "session_count_evidence": "Audited historical session records",
+    "batch_size": 1,
+    "sequential": true,
+    "separate_shape_warmup": 0,
+    "runtime": {
+      "python": "3.13.16",
+      "torch": "2.14.1+cu130",
+      "numpy": "2.4.6",
+      "opencv": "4.14.0",
+      "pillow": "11.3.0",
+      "deterministic_algorithms": true,
+      "precision": "FP32",
+      "cpu_threads": 4,
+      "opencv_threads": 1,
+      "gpu": "NVIDIA L4",
+      "cuda": "13.0",
+      "driver": "580.82.07",
+      "cudnn": 92801,
+      "tf32": false,
+      "cublas_workspace_config": ":4096:8",
+      "ultralytics": {
+        "ultralytics": "8.4.214",
+        "ultralytics-thop": "2.2.4",
+        "nvidia-ml-py": "12.575.51",
+        "ultralytics-platform": "0.1.102"
+      }
+    },
+    "random_seed": 2026,
+    "cudnn_benchmark": false,
+    "file_io_and_decode_included": false,
+    "preprocessing": "single uint8 IR / 255; bottom/right zero padding to 32; original valid area",
+    "width_height_frames": {
+      "720x480": 7938,
+      "934x696": 124,
+      "992x742": 68
+    },
+    "width_height_after_padding": [
+      "736x480",
+      "960x704",
+      "992x768"
+    ]
+  },
+  "quality": {
+    "status": "measured",
+    "object_matching_tolerance_px": 3,
+    "calibration_fppi_cap": 1.0,
+    "threshold_source": "frozen_operating_points.json",
+    "retuned_on_test": false,
+    "calibration_selection": "calibration only; TP>0, cap, max unrounded F1, lower FPPI and threshold"
+  },
+  "development_workloads": {
+    "train_panel_during_calibration": {
+      "role": "full_train",
+      "timing_samples": 46,
+      "width_height_frames": {
+        "720x480": 32,
+        "934x696": 3,
+        "992x742": 11
+      },
+      "excluded_warmups_per_shape": 10,
+      "excluded_warmups_total": 30,
+      "public_calibration_row_fields": "Per-phase timing and peak CUDA memory"
+    },
+    "calibration_pass": {
+      "role": "full_calibration",
+      "frames": 716,
+      "public_calibration_row_fields": "Forward passes, wall time and evaluation/record time",
+      "separate_timing_and_peaks": "Available in historical private score records"
+    },
+    "development_holdout": {
+      "role": "full_holdout",
+      "frames": 716
+    }
+  },
+  "definitions": {
+    "pre": "Decoded host uint8 image to GPU tensor, CUDA synchronized",
+    "model": "Host-timed model(inputs), including native forward operations and CUDA synchronization",
+    "post": "Model output to segmentation probability map or filtered detector candidates, CUDA synchronized",
+    "end_to_end": "Decoded host image to returned postprocess output; excludes file I/O, decode, final operating threshold, object matching and metric or prediction recording",
+    "latency": "Milliseconds per frame; mean, median and 95th percentile of individual intervals",
+    "images_per_s": "Number of intervals divided by their sum in seconds; 1000 / mean milliseconds",
+    "component_share": "Mean phase time / measured E2E mean, expressed as percent",
+    "residual": "Measured E2E mean minus the sum of the three phase means",
+    "residual_roundoff_tolerance_ms": 1e-09,
+    "peak_allocated": "PyTorch maximum allocated bytes after reset, with weights on GPU",
+    "peak_reserved": "PyTorch maximum reserved bytes after reset, including allocator cache",
+    "checkpoint_bytes": "Serialized training artifact size, including training state",
+    "bytes_per_mib": 1048576,
+    "trainable_parameters": "Parameter elements with requires_grad=True when loaded for evaluation",
+    "flops_macs": "Unavailable; the four architectures have no common validated operation counter"
+  },
+  "pareto": {
+    "maximize": "object_f1",
+    "minimize_by_frontier": {
+      "f1_vs_model_mean": [
+        "model_mean_ms"
+      ],
+      "f1_vs_end_to_end_mean": [
+        "end_to_end_mean_ms"
+      ],
+      "f1_vs_peak_allocated": [
+        "peak_allocated_bytes"
+      ],
+      "f1_vs_parameters": [
+        "parameters"
+      ],
+      "f1_vs_e2e_allocated_parameters": [
+        "end_to_end_mean_ms",
+        "peak_allocated_bytes",
+        "parameters"
+      ]
+    },
+    "dominance": "A is weakly preferred on all objectives and strictly preferred on at least one",
+    "comparison": "Original exported numeric values, with exact integer counts and bytes; equal objectives are ties, with no rounding or epsilon applied",
+    "scope": "Eight accepted checkpoints under the measured conditions"
+  }
+}

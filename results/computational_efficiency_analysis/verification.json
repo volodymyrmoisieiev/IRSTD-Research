@@ -1,0 +1,95 @@
+{
+  "schema": "irstd.computational_efficiency.v1",
+  "status": "passed",
+  "source_commit": "8120d0973ff61a0a29ba2c63773afddee174b8af",
+  "script_sha256": "70b8fca2513fea3c36d2f85bc46fa13aa718458adc29ec8d1b4936e209dbd383",
+  "table_and_figure_environment": {
+    "python": "3.12.16",
+    "os": "Windows",
+    "os_release": "10",
+    "architecture": "AMD64",
+    "backend": "Agg",
+    "freetype": "2.6.1",
+    "zlib_runtime": "1.4",
+    "fonts_sha256": {
+      "DejaVuSans.ttf": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+      "DejaVuSans-Bold.ttf": "b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167"
+    },
+    "packages": {
+      "matplotlib": "3.10.0",
+      "numpy": "2.4.6",
+      "Pillow": "11.3.0",
+      "contourpy": "1.4.0",
+      "cycler": "0.12.1",
+      "fonttools": "4.69.1",
+      "kiwisolver": "1.5.1",
+      "packaging": "26.4",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0"
+    }
+  },
+  "counts": {
+    "checkpoints": 8,
+    "frames_per_checkpoint": 8130,
+    "pareto_rows": 40,
+    "verified_data_marks": 166,
+    "png_files": 6,
+    "svg_files": 6
+  },
+  "checks_passed": [
+    "Public input file hashes and exact runtime/quality CSV–JSON agreement",
+    "Unique eight-state roster, model/file identity and frozen test release/receipt chain",
+    "Official Test runtime plus frozen 3 px/FPPI 1.00 point; 8,130 samples in each of four timers",
+    "Separate 46-sample Train timing and 716-frame Calibration pass in historical stage export",
+    "Object metric formulas, counts, fixed thresholds, sample sizes and device configuration",
+    "Bytes/MiB round trips, FPS inversion, latency quantiles, raw E2E component residual and shares",
+    "FLOPs/MACs null in JSON and blank in CSV",
+    "Independent Pareto dominator sets and exact-tie/near-tie/incomparability fixture",
+    "Serialized tables, figure artist coordinates against CSV, SVG element IDs and PNG DPI",
+    "Allowlisted public schema fields and scan for private identifiers and local paths"
+  ],
+  "maximum_absolute_latency_residual_ms": 2.842170943040401e-14,
+  "pareto_frontiers": {
+    "f1_vs_model_mean": [
+      "segformer_imagenet-e12"
+    ],
+    "f1_vs_end_to_end_mean": [
+      "segformer_imagenet-e12"
+    ],
+    "f1_vs_peak_allocated": [
+      "segformer_imagenet-e12",
+      "yolo_coco-e08"
+    ],
+    "f1_vs_parameters": [
+      "segformer_imagenet-e12",
+      "yolo_coco-e08"
+    ],
+    "f1_vs_e2e_allocated_parameters": [
+      "segformer_imagenet-e12",
+      "yolo_scratch-e11",
+      "yolo_scratch-e12",
+      "yolo_coco-e08",
+      "yolo_coco-e12"
+    ]
+  },
+  "files_sha256": {
+    "computational_efficiency_metrics.csv": "ba81811c266f56833ce5f03e7c65de0c4caf37d5911a9d95585fe5f1faf98a12",
+    "latency_breakdown.csv": "a26b052357491ca9446dc7019e72dbb37f44101a662bf43cc533342ec0d402d0",
+    "efficiency_tradeoffs.csv": "c79a4ee3c40e7e350662a6abdd1f0b57f137bd40161391ce65006a5a757cb6e4",
+    "pareto_analysis.csv": "959102e7de245739b038f31d664c475e5f48ea5f9d11ba88616dce4128cec558",
+    "computational_efficiency_metrics.json": "63435cb8477e0d58c1a3c754ad92e702d7a2c9fa1cc7d36424508bc4efe58199",
+    "benchmark_protocol.json": "c619f8341560885a0ed8625622c23c007f5e04e22f07e6bcf7ad52b0d2a207d6",
+    "parameters_and_checkpoint_size.png": "49830d97abdca2211d8d3061ed7a28453572e23cc96be2fdead5a07f806cd629",
+    "parameters_and_checkpoint_size.svg": "da5709970696adb06ccf359b3c89f6e31573dfe5eafde1ed76b24100571dab7c",
+    "latency.png": "c3d5efe208709e69cab8a019f3781deb694dcef27e60aafc452cf5808ef88d2f",
+    "latency.svg": "71fac135e06feb1e32c2bcc539515ebaa5770c7e80e58a70e9d5b8007ae9236c",
+    "throughput.png": "f0d77ade621c8ef5ddcb52669c0601010e3b354e88afd1e26db39c3a595e112a",
+    "throughput.svg": "77bc9f3236b715c2f2992c4ebac1529f5fcc72fae74a32c019b25b9b5b65ddb1",
+    "gpu_memory.png": "00266f84453c25ca1febd494ae85efb001a97a5c9307a7af51506384c469ff88",
+    "gpu_memory.svg": "9a249b9ecf3b574497b3b6914973de60df99d117da92a2a4cb55c4b1513c94a3",
+    "latency_breakdown.png": "d2e639f94723dd3a237c7ff92d2a20931719148d2d65e5107ffcda593dde6e87",
+    "latency_breakdown.svg": "90f40818e8ba2fc2c72eee2a7f800bed9a5640f98f1c825b69f84fe91c8accb8",
+    "quality_efficiency_tradeoffs.png": "9bc4f190b4bbdb5da2795b11c6d46794b723d448dca0871efd7f179b5087e66f",
+    "quality_efficiency_tradeoffs.svg": "556695d60e7ee07ceb6243470b3c1462e2cdea2c29cf54c51fc79cf5fbe68194"
+  }
+}

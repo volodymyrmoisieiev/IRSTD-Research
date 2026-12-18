@@ -2,7 +2,25 @@
 
 **How well do models trained on IRDST-real transfer to unseen datasets?** SegFormer-B0 led on both IRDST splits and the external pool. U-Net led on IRSTD-1k alone. COCO initialization gave YOLO its best in-domain score, but both scratch checkpoints outscored both COCO checkpoints externally.
 
-This educational coursework project supports academic, non-commercial research and evaluation. This purpose statement leaves upstream licenses unchanged. See [rights and attribution](THIRD_PARTY_NOTICES.md) and [prepublication audit](GITHUB_RELEASE_READINESS.md). Dataset images are excluded.
+This educational coursework project supports academic, non-commercial research and evaluation. This purpose statement leaves upstream licenses unchanged. See [rights and attribution](THIRD_PARTY_NOTICES.md) and [prepublication audit](docs/GITHUB_RELEASE_READINESS.md). Dataset images are excluded.
+
+## Repository guide
+
+Start with [reproduction instructions (Українською)](REPRODUCIBILITY.md). Run commands from the repository root. The public checks use saved results and require no GPU.
+
+- [Notebooks and experiment configurations](notebooks/) cover data preparation, training and evaluation. The [protocol](EXPERIMENT_PROTOCOL.md) stays at the path used by the experiment packages.
+- [Analysis scripts](scripts/analysis/) read saved measurements. [Results](results/) group tables and plots by experiment. [Figures](figures/) contains overview charts.
+- [Integrity and provenance](repro/), [release records](release/v1.0.0/), [technical audit](docs/GITHUB_RELEASE_READINESS.md) and [source review](SOURCE_REVIEW.md) document the published files.
+
+## Additional analyses
+
+1. [Test sensitivity](results/final_test/sensitivity_analysis/README.md) examines the effect of excluding 28 similar frames.
+2. [External evaluation](results/cross_dataset/extended_analysis/README.md) breaks down errors across datasets and empty frames.
+3. [Training resources](results/training_efficiency_analysis/README.md) documents 70.423 GPU-hours for training and validation across five runs. Multi-seed budgets are projections. No additional runs were performed.
+4. [Detection by target characteristics](results/extended_detection_analysis/README.md) and [Pd–FPPI curves](results/extended_detection_analysis/segmentation_pd_fppi/README.md) use saved predictions.
+5. [Computational efficiency](results/computational_efficiency_analysis/README.md) compares eight checkpoints on 8,130 Official Test frames. The [46-frame Full Train benchmark](results/computational_efficiency_analysis/full_train_46_timing.csv) ran during calibration, separately from the 716-frame calibration pass.
+
+Full replay of analyses 1, 2 and 4 requires authorized private inputs. The training totals and efficiency comparisons can be checked from public aggregates.
 
 ## Source and demo
 
@@ -10,14 +28,14 @@ Browse [EDA and preprocessing](notebooks/), [training tools](packaging/), [tests
 
 Run `python -B verify.py` from the root to check the source and results without weights.
 
-All eight checkpoints are available from [GitHub Release v1.0.0](https://github.com/volodymyrmoisieiev/IRSTD-Research/releases/tag/v1.0.0) (378 MB total). Use Python 3.12, a short checkout path and a filesystem supporting hard links. From the repository root, run the following commands to download and install missing checkpoints, then verify the installed files offline.
+The eight checkpoints are listed for [GitHub Release v1.0.0](https://github.com/volodymyrmoisieiev/IRSTD-Research/releases/tag/v1.0.0) (378 MB total). Use Python 3.12, a short checkout path and a filesystem supporting hard links. From the repository root, run the following commands to download and install missing checkpoints, then verify the installed files offline.
 
 ```sh
 python -B download_weights.py
 python -B download_weights.py --check
 ```
 
-The downloader checks each file’s size and SHA-256 against the [release manifest](release/v1.0.0/checkpoints.json) before installation. For offline installation, place all eight files under `release-assets/v1.0.0/` using their original names and run `python -B download_weights.py --assets-dir release-assets/v1.0.0`.
+Check [redistribution restrictions](THIRD_PARTY_NOTICES.md) and asset availability before use. The downloader checks each file’s size and SHA-256 against the [release manifest](release/v1.0.0/checkpoints.json) before installation. For offline installation, place all eight files under `release-assets/v1.0.0/` using their original names and run `python -B download_weights.py --assets-dir release-assets/v1.0.0`.
 
 Follow the [demo setup](demo/README.md) for dependencies, then run `python -B -m demo.check_weights` for synthetic CPU inference or `python -B -m demo.app --device cpu` for the interface. The [release inventory](release/v1.0.0/README.md) maps the ten Best and Final selections to files. U-Net and SegFormer each share one file across both selections.
 

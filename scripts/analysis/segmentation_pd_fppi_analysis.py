@@ -860,10 +860,10 @@ SVG або PNG на ширину сторінки. Значення близьк
 Режими `--report-available` і `--verify-only` працюють зі збереженими checkpoint-записами.
 
 ```powershell
-.\\.venv\\Scripts\\python.exe -X utf8 -B .\\segmentation_pd_fppi_analysis.py --plan
-.\\.venv\\Scripts\\python.exe -X utf8 -B .\\segmentation_pd_fppi_analysis.py --workers 2 --max-shards 8
-.\\.venv\\Scripts\\python.exe -X utf8 -B .\\segmentation_pd_fppi_analysis.py --report-available
-.\\.venv\\Scripts\\python.exe -X utf8 -B .\\segmentation_pd_fppi_analysis.py --verify-only
+.\\.venv\\Scripts\\python.exe -X utf8 -B .\\scripts/analysis/segmentation_pd_fppi_analysis.py --plan
+.\\.venv\\Scripts\\python.exe -X utf8 -B .\\scripts/analysis/segmentation_pd_fppi_analysis.py --workers 2 --max-shards 8 --keep-downloads
+.\\.venv\\Scripts\\python.exe -X utf8 -B .\\scripts/analysis/segmentation_pd_fppi_analysis.py --report-available
+.\\.venv\\Scripts\\python.exe -X utf8 -B .\\scripts/analysis/segmentation_pd_fppi_analysis.py --verify-only
 ```
 
 Журнал і часові мітки узгоджуються з повторним використанням 348 checkpoint-файлів без перезапису.
@@ -952,7 +952,7 @@ def export(replay, completed, pilot, output, verify_only):
 
 def command_line():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--project", type=Path, default=Path(__file__).resolve().parent)
+    parser.add_argument("--project", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--workers", type=int, default=2, help="CPU workers, with OpenCV fixed to one thread per call.")
     parser.add_argument("--retries", type=int, default=3, help="Download attempts per file with --drive-adc.")
     parser.add_argument("--max-shards", type=int, help="Maximum number of new shards in this invocation.")

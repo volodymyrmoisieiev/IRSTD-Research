@@ -32,10 +32,10 @@ SVG або PNG на ширину сторінки. Значення близьк
 Режими `--report-available` і `--verify-only` працюють зі збереженими checkpoint-записами.
 
 ```powershell
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --plan
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --workers 2 --max-shards 8
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --report-available
-.\.venv\Scripts\python.exe -X utf8 -B .\segmentation_pd_fppi_analysis.py --verify-only
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --plan
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --workers 2 --max-shards 8 --keep-downloads
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --report-available
+.\.venv\Scripts\python.exe -X utf8 -B .\scripts/analysis/segmentation_pd_fppi_analysis.py --verify-only
 ```
 
 Журнал і часові мітки узгоджуються з повторним використанням 348 checkpoint-файлів без перезапису.

@@ -9,7 +9,7 @@ import gzip
 from pathlib import Path
 from collections import Counter
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
 PUBLIC = ROOT / "results/final_test/sensitivity_analysis"
 LABELS = dict(zip(
     "unet-e12 dnanet-e10 dnanet-e12 segformer_imagenet-e12 yolo_scratch-e11 yolo_scratch-e12 yolo_coco-e08 yolo_coco-e12".split(),
